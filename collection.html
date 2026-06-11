@@ -175,59 +175,65 @@
     <header
       class="fixed top-0 left-0 w-full z-50 flex flex-col items-center justify-between px-margin-mobile md:px-margin-desktop py-base bg-off-white/80 dark:bg-inverse-surface/80 backdrop-blur-xl"
     >
-      <nav
-        class="w-full max-w-container-max flex items-center justify-between h-16"
-      >
-        <div class="flex items-center gap-12">
-          <a
-            class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-on-background dark:text-off-white"
-            href="#"
-            >NIA </a
+       <nav
+      class="fixed top-0 left-0 w-full z-50 flex flex-col items-center justify-between px-margin-mobile md:px-margin-desktop py-base bg-off-white/80 dark:bg-inverse-surface/80 backdrop-blur-xl"
+    >
+      <div class="w-full flex items-center justify-between max-w-container-max">
+        <a href="/index.html">
+          <div
+            class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-on-background dark:text-off-white uppercase"
           >
-          <div class="hidden md:flex gap-8">
-            <a
-              class="font-label-lg text-label-lg text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 hover:text-primary transition-all duration-300"
-              href="#"
-              >Shop</a
-            >
-            <a
-              class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary transition-all duration-300"
-              href="#"
-              >About</a
-            >
-            <a
-              class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary transition-all duration-300"
-              href="#"
-              >Subscription</a
-            >
-            <a
-              class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary transition-all duration-300"
-              href="#"
-              >Wellness</a
-            >
+            NIA
           </div>
+        </a>
+        <div class="hidden md:flex items-center gap-gutter">
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300"
+            href="/collection.html"
+            >Shop</a
+          >
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300"
+            href="/about-nia.html"
+            >About</a
+          >
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300"
+            href="/subscription.html"
+            >Subscription</a
+          >
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300"
+            href="/ritual.html"
+            >Wellness</a
+          >
         </div>
         <div class="flex items-center gap-6">
           <button
-            class="material-symbols-outlined text-on-surface hover:text-primary transition-all duration-300 active:scale-[0.98]"
+            class="material-symbols-outlined text-primary dark:text-primary-fixed text-[24px]"
             data-icon="search"
           >
             search
           </button>
-          <button
-            class="material-symbols-outlined text-on-surface hover:text-primary transition-all duration-300 active:scale-[0.98]"
-            data-icon="person"
-          >
-            person
-          </button>
-          <button
-            class="material-symbols-outlined text-on-surface hover:text-primary transition-all duration-300 active:scale-[0.98]"
-            data-icon="shopping_bag"
-          >
-            shopping_bag
-          </button>
+          <a href="/dashboard.html">
+            <button
+              class="material-symbols-outlined text-primary dark:text-primary-fixed text-[24px] border-b-2 border-primary dark:border-primary-fixed pb-1"
+              data-icon="person"
+            >
+              person
+            </button>
+          </a>
+          <a href="/my-cart.html">
+            <button
+              class="material-symbols-outlined text-primary dark:text-primary-fixed text-[24px]"
+              data-icon="shopping_bag"
+            >
+              shopping_bag
+            </button>
+          </a>
         </div>
-      </nav>
+      </div>
+    </nav>
     </header>
     <main class="pt-32">
       <!-- Editorial Header -->
@@ -516,7 +522,7 @@
           </h4>
           <a
             class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
-            href="#"
+            href="/faqs.html"
             >FAQ</a
           >
           <a

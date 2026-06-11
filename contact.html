@@ -179,56 +179,62 @@
   </head>
   <body class="bg-warm-ivory text-on-background selection:bg-primary/20">
     <!-- TopNavBar -->
-    <nav
-      class="fixed top-0 left-0 w-full z-50 flex flex-col items-center justify-between px-margin-mobile md:px-margin-desktop py-base bg-off-white/80 dark:bg-inverse-surface/80 backdrop-blur-xl"
+   <nav
+      class="fixed top-0 left-0 w-full z-50 flex flex-col items-center justify-between px-margin-mobile md:px-margin-desktop py-base bg-off-white/80 backdrop-blur-xl"
     >
-      <div class="w-full max-w-container-max flex items-center justify-between">
-        <a
-          class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-on-background"
-          href="#"
-          >NIA
+      <div class="max-w-container-max w-full flex items-center justify-between">
+        <a href="/index.html">
+          <div
+            class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-on-background"
+          >
+            NIA
+          </div>
         </a>
-        <div class="hidden md:flex items-center gap-gutter">
+        <div class="hidden md:flex gap-8 items-center">
           <a
-            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all duration-300"
-            href="#"
+            class="font-label-lg text-label-lg text-primary border-b-2 border-primary pb-1 transition-all duration-300"
+            href="/collection.html"
             >Shop</a
           >
           <a
             class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all duration-300"
-            href="#"
+            href="/about-nia.html"
             >About</a
           >
           <a
             class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all duration-300"
-            href="#"
+            href="/subscription.html"
             >Subscription</a
           >
           <a
             class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all duration-300"
-            href="#"
+            href="/ritual.html"
             >Wellness</a
           >
         </div>
         <div class="flex items-center gap-6">
-          <button
-            class="material-symbols-outlined text-primary"
-            data-icon="search"
+          <span
+            class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors"
+            >search</span
           >
-            search
-          </button>
-          <button
-            class="material-symbols-outlined text-primary"
-            data-icon="person"
-          >
-            person
-          </button>
-          <button
-            class="material-symbols-outlined text-primary"
-            data-icon="shopping_bag"
-          >
-            shopping_bag
-          </button>
+          <a href="/dashboard.html">
+            <span
+              class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors"
+              >person</span
+            >
+          </a>
+          <div class="relative cursor-pointer group">
+            <a href="/my-cart.html">
+              <span
+                class="material-symbols-outlined group-hover:text-primary transition-colors"
+                >shopping_bag</span
+              >
+              <span
+                class="absolute -top-1 -right-1 bg-primary text-off-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold"
+                >1</span
+              >
+            </a>
+          </div>
         </div>
       </div>
     </nav>
@@ -467,7 +473,7 @@
         <div class="flex flex-col gap-2">
           <a
             class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-300"
-            href="#"
+            href="/collection.html"
             >Shop All</a
           >
           <a
@@ -489,7 +495,7 @@
         <div class="flex flex-col gap-2">
           <a
             class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-300"
-            href="#"
+            href="faqs.html"
             >FAQ</a
           >
           <a

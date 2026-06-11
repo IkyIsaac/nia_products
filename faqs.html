@@ -173,59 +173,61 @@
   >
     <!-- TopNavBar -->
     <nav
-      class="fixed top-0 left-0 w-full z-50 flex flex-col items-center justify-between px-margin-mobile md:px-margin-desktop py-base bg-off-white/80 dark:bg-inverse-surface/80 backdrop-blur-xl"
+      class="fixed top-0 left-0 w-full z-50 flex flex-col items-center justify-between px-margin-mobile md:px-margin-desktop py-base bg-off-white/80 backdrop-blur-xl"
     >
-      <div
-        class="w-full max-w-container-max flex items-center justify-between h-16"
-      >
-        <div class="flex items-center gap-12">
-          <a
-            class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-on-background dark:text-off-white"
-            href="#"
-            >NIA
-          </a>
-          <div class="hidden md:flex items-center gap-8">
-            <a
-              class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300"
-              href="#"
-              >Shop</a
-            >
-            <a
-              class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300"
-              href="#"
-              >About</a
-            >
-            <a
-              class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300"
-              href="#"
-              >Subscription</a
-            >
-            <a
-              class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300"
-              href="#"
-              >Wellness</a
-            >
+      <div class="max-w-container-max w-full flex items-center justify-between">
+        <a href="/index.html">
+          <div
+            class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-on-background"
+          >
+            NIA
           </div>
+        </a>
+        <div class="hidden md:flex gap-8 items-center">
+          <a
+            class="font-label-lg text-label-lg text-primary border-b-2 border-primary pb-1 transition-all duration-300"
+            href="/collection.html"
+            >Shop</a
+          >
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all duration-300"
+            href="/about-nia.html"
+            >About</a
+          >
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all duration-300"
+            href="/subscription.html"
+            >Subscription</a
+          >
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all duration-300"
+            href="/ritual.html"
+            >Wellness</a
+          >
         </div>
         <div class="flex items-center gap-6">
-          <button
-            class="material-symbols-outlined text-primary dark:text-primary-fixed hover:scale-[0.98] transition-transform"
-            data-icon="search"
+          <span
+            class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors"
+            >search</span
           >
-            search
-          </button>
-          <button
-            class="material-symbols-outlined text-primary dark:text-primary-fixed hover:scale-[0.98] transition-transform"
-            data-icon="person"
-          >
-            person
-          </button>
-          <button
-            class="material-symbols-outlined text-primary dark:text-primary-fixed hover:scale-[0.98] transition-transform"
-            data-icon="shopping_bag"
-          >
-            shopping_bag
-          </button>
+          <a href="/dashboard.html">
+            <span
+              class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors"
+              >person</span
+            >
+          </a>
+          <div class="relative cursor-pointer group">
+            <a href="/my-cart.html">
+              <span
+                class="material-symbols-outlined group-hover:text-primary transition-colors"
+                >shopping_bag</span
+              >
+              <span
+                class="absolute -top-1 -right-1 bg-primary text-off-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold"
+                >1</span
+              >
+            </a>
+          </div>
         </div>
       </div>
     </nav>
@@ -539,7 +541,7 @@
           <li>
             <a
               class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors"
-              href="#"
+              href="/collection.html"
               >Shop All</a
             >
           </li>

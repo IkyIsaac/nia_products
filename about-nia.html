@@ -179,6 +179,65 @@
     <nav
       class="fixed top-0 left-0 w-full z-50 flex flex-col items-center justify-between px-margin-mobile md:px-margin-desktop py-base bg-off-white/80 dark:bg-inverse-surface/80 backdrop-blur-xl"
     >
+      <div class="w-full flex items-center justify-between max-w-container-max">
+        <a href="/index.html">
+          <div
+            class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-on-background dark:text-off-white uppercase"
+          >
+            NIA
+          </div>
+        </a>
+        <div class="hidden md:flex items-center gap-gutter">
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300"
+            href="/collection.html"
+            >Shop</a
+          >
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300"
+            href="/about-nia.html"
+            >About</a
+          >
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300"
+            href="/subscription.html"
+            >Subscription</a
+          >
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300"
+            href="/ritual.html"
+            >Wellness</a
+          >
+        </div>
+        <div class="flex items-center gap-6">
+          <button
+            class="material-symbols-outlined text-primary dark:text-primary-fixed text-[24px]"
+            data-icon="search"
+          >
+            search
+          </button>
+          <a href="/dashboard.html">
+            <button
+              class="material-symbols-outlined text-primary dark:text-primary-fixed text-[24px] border-b-2 border-primary dark:border-primary-fixed pb-1"
+              data-icon="person"
+            >
+              person
+            </button>
+          </a>
+          <a href="/my-cart.html">
+            <button
+              class="material-symbols-outlined text-primary dark:text-primary-fixed text-[24px]"
+              data-icon="shopping_bag"
+            >
+              shopping_bag
+            </button>
+          </a>
+        </div>
+      </div>
+    </nav>
+    <!-- <nav
+      class="fixed top-0 left-0 w-full z-50 flex flex-col items-center justify-between px-margin-mobile md:px-margin-desktop py-base bg-off-white/80 dark:bg-inverse-surface/80 backdrop-blur-xl"
+    >
       <div class="flex items-center justify-between w-full max-w-container-max">
         <div
           class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-on-background dark:text-off-white"
@@ -219,7 +278,7 @@
           </button>
         </div>
       </div>
-    </nav>
+    </nav> -->
     <!-- Hero Section -->
     <header
       class="relative min-h-screen flex items-center pt-24 overflow-hidden"
@@ -240,11 +299,13 @@
             Bridging the gap between ancient East African wisdom and modern
             bio-available nutrition for the global high-achiever.
           </p>
-          <button
-            class="bg-inverse-surface text-off-white px-8 py-4 uppercase font-label-lg text-label-lg hover:bg-primary transition-colors duration-300 tracking-widest"
-          >
-            The Ritual
-          </button>
+          <a href="/ritual.html">
+            <button
+              class="bg-inverse-surface text-off-white px-8 py-4 uppercase font-label-lg text-label-lg hover:bg-primary transition-colors duration-300 tracking-widest"
+            >
+              The Ritual
+            </button>
+          </a>
         </div>
         <div class="md:col-span-6 relative">
           <div
@@ -514,12 +575,12 @@
         >
           <a
             class="bg-primary text-off-white px-12 py-5 uppercase font-label-lg text-label-lg tracking-[0.2em] hover:bg-inverse-surface transition-all duration-300 sunlight-shadow"
-            href="#"
+            href="/collection.html"
             >Shop the Collection</a
           >
           <a
             class="border border-outline px-12 py-5 uppercase font-label-lg text-label-lg tracking-[0.2em] hover:bg-warm-grey transition-all duration-300"
-            href="#"
+            href="/contact.html"
             >Consult a Specialist</a
           >
         </div>
@@ -577,7 +638,7 @@
           <li>
             <a
               class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors"
-              href="#"
+              href="/contact.html"
               >Contact</a
             >
           </li>
@@ -593,7 +654,7 @@
           <li>
             <a
               class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors"
-              href="#"
+              href="faqs.html"
               >FAQ</a
             >
           </li>
