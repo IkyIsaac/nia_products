@@ -1,0 +1,592 @@
+<!doctype html>
+
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>The Collection | NIA </title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 300,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .sunlight-shadow {
+        box-shadow: 0 20px 40px -10px rgba(115, 92, 0, 0.08);
+      }
+      .editorial-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      }
+      @media (min-width: 1024px) {
+        .editorial-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      .product-image-container:hover .quick-add-overlay {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              surface: "#fcf9f8",
+              outline: "#7f7663",
+              "inverse-on-surface": "#f3f0ef",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#fcf9f8",
+              "tertiary-fixed": "#e4e4cc",
+              "error-container": "#ffdad6",
+              "off-white": "#FFFFFF",
+              "primary-fixed-dim": "#e9c349",
+              "on-secondary-fixed-variant": "#554500",
+              "on-tertiary-fixed-variant": "#474836",
+              "on-background": "#1c1b1b",
+              "surface-variant": "#e5e2e1",
+              "primary-container": "#d4af37",
+              "on-error-container": "#93000a",
+              "on-primary-container": "#554300",
+              "surface-dim": "#dcd9d9",
+              "on-error": "#ffffff",
+              "on-tertiary-container": "#454634",
+              "surface-container-high": "#ebe7e7",
+              "on-tertiary-fixed": "#1b1d0e",
+              "warm-grey": "#E5E4E2",
+              "on-secondary-container": "#735f00",
+              "on-secondary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "secondary-fixed": "#ffe174",
+              "warm-ivory": "#FAF9F6",
+              secondary: "#705d00",
+              "outline-variant": "#d0c5af",
+              "surface-container-highest": "#e5e2e1",
+              "surface-tint": "#735c00",
+              "on-primary-fixed-variant": "#574500",
+              "on-primary": "#ffffff",
+              primary: "#735c00",
+              "on-primary-fixed": "#241a00",
+              "on-surface": "#1c1b1b",
+              "tertiary-container": "#b4b49d",
+              "primary-fixed": "#ffe088",
+              "inverse-primary": "#e9c349",
+              "secondary-fixed-dim": "#e7c433",
+              "tertiary-fixed-dim": "#c8c8b0",
+              tertiary: "#5e604d",
+              "surface-container-low": "#f6f3f2",
+              "on-surface-variant": "#4d4635",
+              "surface-container": "#f0edec",
+              background: "#fcf9f8",
+              "secondary-container": "#ffda49",
+              error: "#ba1a1a",
+              "inverse-surface": "#313030",
+              "on-secondary-fixed": "#221b00",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              "container-max": "1440px",
+              "section-gap": "120px",
+              "margin-mobile": "20px",
+              gutter: "24px",
+              "margin-desktop": "80px",
+              base: "8px",
+            },
+            fontFamily: {
+              "label-md": ["Montserrat"],
+              "display-lg": ["Playfair Display"],
+              "body-md": ["Montserrat"],
+              "headline-lg-mobile": ["Playfair Display"],
+              "headline-lg": ["Playfair Display"],
+              "label-lg": ["Montserrat"],
+              "body-lg": ["Montserrat"],
+              "headline-md": ["Playfair Display"],
+              "display-lg-mobile": ["Playfair Display"],
+            },
+            fontSize: {
+              "label-md": [
+                "12px",
+                {
+                  lineHeight: "1.2",
+                  letterSpacing: "0.05em",
+                  fontWeight: "500",
+                },
+              ],
+              "display-lg": [
+                "64px",
+                {
+                  lineHeight: "1.1",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+              "headline-lg-mobile": [
+                "32px",
+                { lineHeight: "1.2", fontWeight: "600" },
+              ],
+              "headline-lg": ["48px", { lineHeight: "1.2", fontWeight: "600" }],
+              "label-lg": [
+                "14px",
+                {
+                  lineHeight: "1.2",
+                  letterSpacing: "0.1em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+              "headline-md": ["32px", { lineHeight: "1.3", fontWeight: "500" }],
+              "display-lg-mobile": [
+                "40px",
+                { lineHeight: "1.2", fontWeight: "700" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-warm-ivory text-on-background selection:bg-primary-fixed selection:text-on-primary-fixed"
+  >
+    <!-- TopNavBar -->
+    <header
+      class="fixed top-0 left-0 w-full z-50 flex flex-col items-center justify-between px-margin-mobile md:px-margin-desktop py-base bg-off-white/80 dark:bg-inverse-surface/80 backdrop-blur-xl"
+    >
+      <nav
+        class="w-full max-w-container-max flex items-center justify-between h-16"
+      >
+        <div class="flex items-center gap-12">
+          <a
+            class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-on-background dark:text-off-white"
+            href="#"
+            >NIA </a
+          >
+          <div class="hidden md:flex gap-8">
+            <a
+              class="font-label-lg text-label-lg text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 hover:text-primary transition-all duration-300"
+              href="#"
+              >Shop</a
+            >
+            <a
+              class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary transition-all duration-300"
+              href="#"
+              >About</a
+            >
+            <a
+              class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary transition-all duration-300"
+              href="#"
+              >Subscription</a
+            >
+            <a
+              class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary transition-all duration-300"
+              href="#"
+              >Wellness</a
+            >
+          </div>
+        </div>
+        <div class="flex items-center gap-6">
+          <button
+            class="material-symbols-outlined text-on-surface hover:text-primary transition-all duration-300 active:scale-[0.98]"
+            data-icon="search"
+          >
+            search
+          </button>
+          <button
+            class="material-symbols-outlined text-on-surface hover:text-primary transition-all duration-300 active:scale-[0.98]"
+            data-icon="person"
+          >
+            person
+          </button>
+          <button
+            class="material-symbols-outlined text-on-surface hover:text-primary transition-all duration-300 active:scale-[0.98]"
+            data-icon="shopping_bag"
+          >
+            shopping_bag
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main class="pt-32">
+      <!-- Editorial Header -->
+      <section
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-section-gap"
+      >
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between gap-base border-b border-warm-grey pb-base"
+        >
+          <div class="max-w-2xl">
+            <span
+              class="font-label-lg text-label-lg text-primary uppercase tracking-[0.2em] mb-4 block"
+              >Lishe Bora</span
+            >
+            <h1
+              class="font-display-lg text-display-lg-mobile md:text-display-lg mb-4"
+            >
+              The Collection
+            </h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant">
+              Pure Tanzanian Seamoss, harvested for vitality. Ethically sourced
+              from the pristine waters of the Zanzibar archipelago.
+            </p>
+          </div>
+          <div class="flex items-center gap-4 mb-4">
+            <button
+              class="flex items-center gap-2 px-6 py-3 border border-on-background/10 hover:border-on-background transition-colors duration-300"
+            >
+              <span class="font-label-lg text-label-lg">FORM</span>
+              <span class="material-symbols-outlined text-[18px]"
+                >keyboard_arrow_down</span
+              >
+            </button>
+            <button
+              class="flex items-center gap-2 px-6 py-3 border border-on-background/10 hover:border-on-background transition-colors duration-300"
+            >
+              <span class="font-label-lg text-label-lg">SORT</span>
+              <span class="material-symbols-outlined text-[18px]">sort</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- Product Grid -->
+      <section
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-section-gap"
+      >
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+          <!-- Product 1: Gel -->
+          <div class="group relative">
+            <a href="/product.html">
+              <div
+                class="product-image-container relative aspect-[4/5] bg-warm-grey overflow-hidden mb-6"
+              >
+                <img
+                  class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  data-alt="A premium luxury glass jar containing translucent sea moss gel, set against a minimalist warm ivory background with soft sunlight shadows. The packaging features elegant gold typography and a clean editorial design. The lighting is soft and airy, evoking a high-end skincare aesthetic with a palette of cream, gold, and sea-foam tones."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4Wn8XwtMR1rFgOzqwyvYJDRBtG9UMgvqP68mt8pqTQwtXuzqSyqoyPxUBuyos8t8mM-LDSkd4-K0-XMqow39xNjMnN3Q_Bi2tvrd6j1py29ZaU1Qlc3BgShVY8lqP3csmxk4n8iLtdt4N0xCEud4yDCf-MJQTaj6Zgo6OmhzQQsmi-XsoEfRQq69uCvBt49jHYFpzRShCq7QZ9j7ZF1izl0-nVltvDCG_T5m8qWrTm4vhfC_eLJPl2OiCVthedzCoGudJDJUYqXoX"
+                />
+                <div
+                  class="absolute top-4 left-4 bg-tertiary-container/90 px-3 py-1 rounded-full"
+                >
+                  <span
+                    class="font-label-md text-label-md text-on-tertiary-container"
+                    >SUBSCRIBE &amp; SAVE 10%</span
+                  >
+                </div>
+                <div
+                  class="quick-add-overlay absolute inset-0 bg-black/5 flex items-end p-6 opacity-0 translate-y-4 transition-all duration-300"
+                >
+                  <button
+                    class="w-full bg-on-background text-off-white py-4 font-label-lg text-label-lg uppercase tracking-widest hover:bg-primary transition-colors duration-300"
+                  >
+                    Quick Add
+                  </button>
+                </div>
+              </div>
+              <div class="space-y-1">
+                <h3 class="font-headline-md text-headline-md">
+                  Zanzibar Gold Gel
+                </h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                  Wildcrafted • Original Infusion
+                </p>
+                <p class="font-label-lg text-label-lg font-bold mt-2">
+                  TZS 45,000
+                </p>
+              </div>
+            </a>
+          </div>
+          <!-- Product 2: Powder -->
+          <div class="group relative">
+            <a href="/product.html">
+
+                <div
+                  class="product-image-container relative aspect-[4/5] bg-warm-grey overflow-hidden mb-6"
+                >
+                  <img
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    data-alt="A minimalist matte black pouch of sea moss powder displayed on a natural stone surface. The setting is a serene, sun-drenched minimalist studio with warm ivory walls. The image highlights the fine texture of the nutrient-dense powder and the premium branding. The mood is sophisticated and clinical yet organic."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGa0-oJ9RcpftGRmKtTwnEz-QOHv3vcJMounWO8bRSd3AtNOJwuIHgjiG7-Bkquiz9QFudH5cIvqLSWIoo7hAIBZq6E7uRt9g1uSYK0PL4VZdNCcpmaAMzNXE97OjizYyvmQIltlEDy_9SO1HejVuOyneE-OZH3MHUJWQGlmp0rA__tnGrXf-vZ1BYEcuACfsy4x72X2Hbl5Xhv5LAVXSAdy-B_FyoiIZ-Cvq9_8ZzG3orgAuBM4gTufRDGT0VjNrO9InIju-CgnOL"
+                  />
+                  <div
+                    class="quick-add-overlay absolute inset-0 bg-black/5 flex items-end p-6 opacity-0 translate-y-4 transition-all duration-300"
+                  >
+                    <button
+                      class="w-full bg-on-background text-off-white py-4 font-label-lg text-label-lg uppercase tracking-widest hover:bg-primary transition-colors duration-300"
+                    >
+                      Quick Add
+                    </button>
+                  </div>
+                </div>
+                <div class="space-y-1">
+                  <h3 class="font-headline-md text-headline-md">
+                    Pure Vitality Powder
+                  </h3>
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    Finely Milled • Bioavailable
+                  </p>
+                  <p class="font-label-lg text-label-lg font-bold mt-2">
+                    TZS 35,000
+                  </p>
+                </div>
+            </a>
+          </div>
+          <!-- Product 3: Capsules -->
+          <div class="group relative">
+            <a href="/product.html">
+
+                <div
+                  class="product-image-container relative aspect-[4/5] bg-warm-grey overflow-hidden mb-6"
+                >
+                  <img
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    data-alt="High-end amber glass supplement bottle with NIA  branding, filled with golden sea moss capsules. The bottle is placed on a white marble surface with a soft, elongated shadow. The lighting is bright and clear, reflecting a modern wellness aesthetic. The overall tone is luxurious and trustworthy."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBny4SbmHslhiyh7gwAViQlpR3lwZ-ILcQzjc5Z0QK_Qn-SF3JOTjzlS7sM14tnSkSfCNKYfl5fcojfDWMjzHVW3mkTxsH_Ya9A3hQCuK8Knuj4k8qkBYtxpsW5wzkyvGu9zYLKSi5Y8jeyVXRJihbxHayjwW08Lgg75fA4J2BBOSQCoy2QNA7CVksrNlKnt2IcGrQClP9IgvZi9HWfVlpB6-xMBiuGMiKPptAsZJXVB2bmqHFqeRi7fZjIJdwvzXml9CW09GT7H5Lm"
+                  />
+                  <div
+                    class="absolute top-4 left-4 bg-tertiary-container/90 px-3 py-1 rounded-full"
+                  >
+                    <span
+                      class="font-label-md text-label-md text-on-tertiary-container"
+                      >BEST SELLER</span
+                    >
+                  </div>
+                  <div
+                    class="quick-add-overlay absolute inset-0 bg-black/5 flex items-end p-6 opacity-0 translate-y-4 transition-all duration-300"
+                  >
+                    <button
+                      class="w-full bg-on-background text-off-white py-4 font-label-lg text-label-lg uppercase tracking-widest hover:bg-primary transition-colors duration-300"
+                    >
+                      Quick Add
+                    </button>
+                  </div>
+                </div>
+                <div class="space-y-1">
+                  <h3 class="font-headline-md text-headline-md">
+                    Daily Sea Essence
+                  </h3>
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    Vegetarian Capsules • 60 Count
+                  </p>
+                  <p class="font-label-lg text-label-lg font-bold mt-2">
+                    TZS 55,000
+                  </p>
+                </div>
+            </a>
+          </div>
+          <!-- Product 4: Raw -->
+          <div class="group relative">
+            <a href="/product.html">
+
+                <div
+                  class="product-image-container relative aspect-[4/5] bg-warm-grey overflow-hidden mb-6"
+                >
+                  <img
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    data-alt="A beautiful close-up of raw, sun-dried Tanzanian sea moss with its intricate, branch-like structure. The moss is elegantly arranged on a piece of natural driftwood in a bright, airy coastal setting. The color palette includes natural sandy beiges and warm whites, emphasizing its organic origin and pure vitality."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuB74eDEvY_8APnNqZjqsz6GCqGxe3XcFHAQWgWJ2QNbMSbve7ZveKVqmYkRmm94QmXE9sZQJ6Dqe9V3ZQpauFmPF8H2eUU8Aqnn3vCvAEorSvD5qUdL99pfR2h4agwvcwVI-CwRG61yxTK562Y11KD7RfAMiUgv_LsJXhYfcUwJyS-_S990yuGuDFyPY9m5rhem5wF5yWzw8wCACfrpG_GvbZJ8atpyenCjgXlqijJ01HKQYuvAWwIiBC45orQBtnJTNheiH6BfoEHY"
+                  />
+                  <div
+                    class="quick-add-overlay absolute inset-0 bg-black/5 flex items-end p-6 opacity-0 translate-y-4 transition-all duration-300"
+                  >
+                    <button
+                      class="w-full bg-on-background text-off-white py-4 font-label-lg text-label-lg uppercase tracking-widest hover:bg-primary transition-colors duration-300"
+                    >
+                      Quick Add
+                    </button>
+                  </div>
+                </div>
+                <div class="space-y-1">
+                  <h3 class="font-headline-md text-headline-md">Wild Raw Moss</h3>
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    Sun-Dried • 100% Organic
+                  </p>
+                  <p class="font-label-lg text-label-lg font-bold mt-2">
+                    TZS 60,000
+                  </p>
+                </div>
+              </div>
+            </a>
+        </div>
+      </section>
+      <!-- Newsletter / Community Section -->
+      <section class="bg-surface-container-low py-section-gap">
+        <div
+          class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center"
+        >
+          <h2
+            class="font-display-lg text-display-lg-mobile md:text-headline-lg mb-6"
+          >
+            Join the Vitality Circle
+          </h2>
+          <p
+            class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mx-auto mb-12"
+          >
+            Receive exclusive wellness rituals, nutritional insights from
+            Tanzania, and early access to our limited harvests.
+          </p>
+          <form class="max-w-md mx-auto flex flex-col md:flex-row gap-4">
+            <input
+              class="flex-grow bg-transparent border-b border-on-background/20 focus:border-on-background py-3 font-label-lg text-label-lg outline-none transition-colors duration-300"
+              placeholder="YOUR EMAIL"
+              type="email"
+            />
+            <button
+              class="bg-on-background text-off-white px-10 py-3 font-label-lg text-label-lg uppercase tracking-widest hover:bg-primary transition-all duration-300"
+            >
+              Join
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="w-full bg-surface-container-low dark:bg-inverse-surface border-t border-warm-grey"
+    >
+      <div
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap grid grid-cols-1 md:grid-cols-4 gap-gutter"
+      >
+        <div class="md:col-span-1">
+          <a
+            class="font-display-lg text-headline-lg text-primary dark:text-primary-fixed mb-8 block"
+            href="#"
+            >NIA </a
+          >
+          <p
+            class="font-body-md text-body-md text-on-surface-variant leading-relaxed"
+          >
+            Elevating daily wellness through the potent nutrients of the
+            Tanzanian coast.
+          </p>
+        </div>
+        <div class="flex flex-col gap-4">
+          <h4
+            class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface mb-2"
+          >
+            Shop
+          </h4>
+          <a
+            class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+            href="#"
+            >All Products</a
+          >
+          <a
+            class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+            href="#"
+            >Gels</a
+          >
+          <a
+            class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+            href="#"
+            >Bundles</a
+          >
+          <a
+            class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+            href="#"
+            >Sustainability</a
+          >
+        </div>
+        <div class="flex flex-col gap-4">
+          <h4
+            class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface mb-2"
+          >
+            Service
+          </h4>
+          <a
+            class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+            href="#"
+            >FAQ</a
+          >
+          <a
+            class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+            href="#"
+            >Contact</a
+          >
+          <a
+            class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+            href="#"
+            >Shipping</a
+          >
+          <a
+            class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+            href="#"
+            >Returns</a
+          >
+        </div>
+        <div class="flex flex-col gap-4">
+          <h4
+            class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface mb-2"
+          >
+            Connect
+          </h4>
+          <a
+            class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+            href="#"
+            >Instagram</a
+          >
+          <a
+            class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+            href="#"
+            >Journal</a
+          >
+          <div class="mt-4 p-4 border border-outline/20">
+            <p
+              class="font-label-md text-label-md uppercase tracking-wider mb-2"
+            >
+              Office
+            </p>
+            <p class="font-body-md text-body-md">Dar es Salaam, Tanzania</p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-8 border-t border-warm-grey text-center"
+      >
+        <p class="font-label-md text-label-md text-on-surface-variant">
+          © 2024 NIA . CRAFTED IN TANZANIA.
+        </p>
+      </div>
+    </footer>
+    <script>
+      // Micro-interactions and UI Logic
+      document.querySelectorAll("button").forEach((btn) => {
+        btn.addEventListener("click", function () {
+          this.classList.add("scale-[0.98]");
+          setTimeout(() => this.classList.remove("scale-[0.98]"), 150);
+        });
+      });
+
+      // Sticky Nav Blur Effect on Scroll
+      window.addEventListener("scroll", () => {
+        const header = document.querySelector("header");
+        if (window.scrollY > 50) {
+          header.classList.add("shadow-sm");
+        } else {
+          header.classList.remove("shadow-sm");
+        }
+      });
+    </script>
+  </body>
+</html>

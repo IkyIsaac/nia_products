@@ -1,0 +1,602 @@
+<!doctype html>
+
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Your Daily Ritual Selection | NIA</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              surface: "#fcf9f8",
+              outline: "#7f7663",
+              "inverse-on-surface": "#f3f0ef",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#fcf9f8",
+              "tertiary-fixed": "#e4e4cc",
+              "error-container": "#ffdad6",
+              "off-white": "#FFFFFF",
+              "primary-fixed-dim": "#e9c349",
+              "on-secondary-fixed-variant": "#554500",
+              "on-tertiary-fixed-variant": "#474836",
+              "on-background": "#1c1b1b",
+              "surface-variant": "#e5e2e1",
+              "primary-container": "#d4af37",
+              "on-error-container": "#93000a",
+              "on-primary-container": "#554300",
+              "surface-dim": "#dcd9d9",
+              "on-error": "#ffffff",
+              "on-tertiary-container": "#454634",
+              "surface-container-high": "#ebe7e7",
+              "on-tertiary-fixed": "#1b1d0e",
+              "warm-grey": "#E5E4E2",
+              "on-secondary-container": "#735f00",
+              "on-secondary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "secondary-fixed": "#ffe174",
+              "warm-ivory": "#FAF9F6",
+              secondary: "#705d00",
+              "outline-variant": "#d0c5af",
+              "surface-container-highest": "#e5e2e1",
+              "surface-tint": "#735c00",
+              "on-primary-fixed-variant": "#574500",
+              "on-primary": "#ffffff",
+              primary: "#735c00",
+              "on-primary-fixed": "#241a00",
+              "on-surface": "#1c1b1b",
+              "tertiary-container": "#b4b49d",
+              "primary-fixed": "#ffe088",
+              "inverse-primary": "#e9c349",
+              "secondary-fixed-dim": "#e7c433",
+              "tertiary-fixed-dim": "#c8c8b0",
+              tertiary: "#5e604d",
+              "surface-container-low": "#f6f3f2",
+              "on-surface-variant": "#4d4635",
+              "surface-container": "#f0edec",
+              background: "#fcf9f8",
+              "secondary-container": "#ffda49",
+              error: "#ba1a1a",
+              "inverse-surface": "#313030",
+              "on-secondary-fixed": "#221b00",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              "container-max": "1440px",
+              "section-gap": "120px",
+              "margin-mobile": "20px",
+              gutter: "24px",
+              "margin-desktop": "80px",
+              base: "8px",
+            },
+            fontFamily: {
+              "label-md": ["Montserrat"],
+              "display-lg": ["Playfair Display"],
+              "body-md": ["Montserrat"],
+              "headline-lg-mobile": ["Playfair Display"],
+              "headline-lg": ["Playfair Display"],
+              "label-lg": ["Montserrat"],
+              "body-lg": ["Montserrat"],
+              "headline-md": ["Playfair Display"],
+              "display-lg-mobile": ["Playfair Display"],
+            },
+            fontSize: {
+              "label-md": [
+                "12px",
+                {
+                  lineHeight: "1.2",
+                  letterSpacing: "0.05em",
+                  fontWeight: "500",
+                },
+              ],
+              "display-lg": [
+                "64px",
+                {
+                  lineHeight: "1.1",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+              "headline-lg-mobile": [
+                "32px",
+                { lineHeight: "1.2", fontWeight: "600" },
+              ],
+              "headline-lg": ["48px", { lineHeight: "1.2", fontWeight: "600" }],
+              "label-lg": [
+                "14px",
+                {
+                  lineHeight: "1.2",
+                  letterSpacing: "0.1em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+              "headline-md": ["32px", { lineHeight: "1.3", fontWeight: "500" }],
+              "display-lg-mobile": [
+                "40px",
+                { lineHeight: "1.2", fontWeight: "700" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .sunlight-shadow {
+        box-shadow: 0 20px 40px -15px rgba(115, 92, 0, 0.08);
+      }
+      .editorial-line {
+        position: relative;
+      }
+      .editorial-line::after {
+        content: "";
+        position: absolute;
+        bottom: -20px;
+        left: 0;
+        width: 60px;
+        height: 1px;
+        background-color: #1c1b1b;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-warm-ivory text-on-background selection:bg-primary-fixed selection:text-on-primary-fixed-variant"
+  >
+    <!-- Top Navigation -->
+    <nav
+      class="fixed top-0 left-0 w-full z-50 flex flex-col items-center justify-between px-margin-mobile md:px-margin-desktop py-base bg-off-white/80 backdrop-blur-xl"
+    >
+      <div class="w-full max-w-container-max flex items-center justify-between">
+        <div class="flex items-center gap-12">
+          <a
+            class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-on-background"
+            href="#"
+            >NIA
+          </a>
+          <div class="hidden md:flex gap-8">
+            <a
+              class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all duration-300"
+              href="#"
+              >Shop</a
+            >
+            <a
+              class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all duration-300"
+              href="#"
+              >About</a
+            >
+            <a
+              class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all duration-300"
+              href="#"
+              >Subscription</a
+            >
+            <a
+              class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all duration-300"
+              href="#"
+              >Wellness</a
+            >
+          </div>
+        </div>
+        <div class="flex items-center gap-6">
+          <button class="p-2 hover:text-primary transition-all">
+            <span class="material-symbols-outlined" data-icon="search"
+              >search</span
+            >
+          </button>
+          <button class="p-2 hover:text-primary transition-all">
+            <span class="material-symbols-outlined" data-icon="person"
+              >person</span
+            >
+          </button>
+          <button class="p-2 text-primary border-b-2 border-primary pb-1">
+            <span class="material-symbols-outlined" data-icon="shopping_bag"
+              >shopping_bag</span
+            >
+          </button>
+        </div>
+      </div>
+    </nav>
+    <main
+      class="pt-[140px] pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto"
+    >
+      <!-- Editorial Header -->
+      <header class="mb-section-gap">
+        <span
+          class="font-label-lg text-label-lg text-primary uppercase tracking-widest mb-4 block"
+          >Your Selection</span
+        >
+        <h1
+          class="font-display-lg text-display-lg-mobile md:text-display-lg editorial-line"
+        >
+          Your Daily Ritual Selection
+        </h1>
+      </header>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+        <!-- Cart Items List -->
+        <section class="lg:col-span-8 space-y-12">
+          <!-- Item 1: Seamoss Gel -->
+          <div
+            class="flex flex-col md:flex-row gap-8 items-center md:items-start group transition-all duration-300"
+          >
+            <div
+              class="w-full md:w-48 aspect-square overflow-hidden bg-warm-grey"
+            >
+              <img
+                alt="Premium Seamoss Gel"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                data-alt="A macro studio photograph of a premium glass jar containing translucent, golden sea moss gel. The lighting is soft and ethereal, emphasizing the smooth texture of the gel. The jar sits on a clean, ivory-colored surface with soft ambient shadows. The overall aesthetic is minimalist, clean, and luxurious, evoking high-end skincare or boutique wellness products."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4d3NByojZC3O8AZ9crV5NvX7RPY__IjjpFyHdMarY2DUNNfHwgR2cNLhsmsvyQanR51tuWbNSALjkaQ313IMvIsqeX9cnA3XXPzjjUs1VfDMP9afB11TPWIuOyPVXLgFPb2Aun8ju78TrUMr28e4fcqNNRnJY0k-C1L90pT0BmQ3CIlHGekLfNVIaDeIZUnTQndGReok_lSG0MHp7J40sCkUQO8ZFVtPxfG7HcwBkRjd-tHyIRZMotI7jZClfbtD20D1ktKR0HKMK"
+              />
+            </div>
+            <div class="flex-1 flex flex-col justify-between h-full py-2">
+              <div class="flex justify-between items-start">
+                <div>
+                  <h3 class="font-headline-md text-headline-md mb-2">
+                    Wildcrafted Seamoss Gel
+                  </h3>
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    500ml — Gold Infusion
+                  </p>
+                </div>
+                <button class="text-outline hover:text-error transition-colors">
+                  <span class="material-symbols-outlined" data-icon="close"
+                    >close</span
+                  >
+                </button>
+              </div>
+              <div class="flex items-center justify-between mt-8">
+                <div
+                  class="flex items-center border border-warm-grey px-4 py-2 gap-6"
+                >
+                  <button class="hover:text-primary">-</button>
+                  <span class="font-label-lg text-label-lg">1</span>
+                  <button class="hover:text-primary">+</button>
+                </div>
+                <span class="font-label-lg text-label-lg font-bold"
+                  >45,000 TZS</span
+                >
+              </div>
+            </div>
+          </div>
+          <div class="h-px bg-warm-grey w-full"></div>
+          <!-- Item 2: Seamoss Powder -->
+          <div
+            class="flex flex-col md:flex-row gap-8 items-center md:items-start group transition-all duration-300"
+          >
+            <div
+              class="w-full md:w-48 aspect-square overflow-hidden bg-warm-grey"
+            >
+              <img
+                alt="Seamoss Powder"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                data-alt="A high-angle studio shot of a minimalist pouch filled with fine, cream-colored sea moss powder. A small wooden spoon rests next to a spill of the powder on a textured warm ivory background. The scene is bathed in soft, natural sunlight creating delicate shadows. The palette is dominated by neutral, earthy tones, reflecting Tanzanian heritage and modern luxury health."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDipPEY_T6X5bLWMsTKhcOfv3Uh1QLuekYT_n1utoqM77eHvEvnrR4KnVZRdG0Pm_9IJM_vtNOTcGKs2lC1sMJq6QV5Y-aBnboZmavNGeF5bjHXFRBPYp20oyqWSFejNldfaXiUkYYkbTj3rynv9aKBxRWDGF0Jz5qUrGH9zgJrajJUvjdBN2T6TW2TnqeRVDowmtTcfaupYYaCMvffkYOX-zb-tvTH786Erg_-U-jRTIgnHHs0T2BctIbwKI6DQMQiYjCLyziZFSp5"
+              />
+            </div>
+            <div class="flex-1 flex flex-col justify-between h-full py-2">
+              <div class="flex justify-between items-start">
+                <div>
+                  <h3 class="font-headline-md text-headline-md mb-2">
+                    Organic Seamoss Powder
+                  </h3>
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    250g — Finely Milled
+                  </p>
+                </div>
+                <button class="text-outline hover:text-error transition-colors">
+                  <span class="material-symbols-outlined" data-icon="close"
+                    >close</span
+                  >
+                </button>
+              </div>
+              <div class="flex items-center justify-between mt-8">
+                <div
+                  class="flex items-center border border-warm-grey px-4 py-2 gap-6"
+                >
+                  <button class="hover:text-primary">-</button>
+                  <span class="font-label-lg text-label-lg">1</span>
+                  <button class="hover:text-primary">+</button>
+                </div>
+                <span class="font-label-lg text-label-lg font-bold"
+                  >38,000 TZS</span
+                >
+              </div>
+            </div>
+          </div>
+          <!-- Upsell Section -->
+          <div class="pt-section-gap">
+            <h4 class="font-headline-sm text-headline-sm mb-8">
+              Complete Your Ritual
+            </h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+              <!-- Suggestion 1 -->
+              <div
+                class="bg-off-white p-6 sunlight-shadow flex gap-6 group hover:translate-y-[-4px] transition-transform duration-300"
+              >
+                <div class="w-24 h-24 bg-warm-grey flex-shrink-0">
+                  <img
+                    alt="Seamoss Capsules"
+                    class="w-full h-full object-cover"
+                    data-alt="Modern dark glass apothecary bottle containing golden sea moss capsules, positioned on a clean warm ivory surface. Soft morning light streams across the scene, creating elegant elongated shadows. The visual style is premium and editorial, using a palette of deep browns, golds, and off-whites."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ7vzWpcWdraa2c59RX5muBCg8aPscic2sEnBokuIxpduZ_pd8kbNRgGy15PHmiXPkzn7yApH_GjwynshxZTaBlCIJV1R1nVo7VRSwRaWo1e8Fhf6xahq8Xr9p6Q92fpEK2M6ch8udOTES_5sCTI25B20gW-CmEQ3RGIYtH1ROm5xM-DmzFhSRDeFXUX77hkekJrQX9f3UVZz7OCsuxS8XM1_ueJTJk3INJ1KeWvT155cz4UhMtHL59fxjUbYykrBy1oypvHb72JeH"
+                  />
+                </div>
+                <div class="flex flex-col justify-between py-1">
+                  <div>
+                    <h5 class="font-label-lg text-label-lg">
+                      Seamoss Capsules
+                    </h5>
+                    <p class="font-label-md text-label-md text-primary mt-1">
+                      55,000 TZS
+                    </p>
+                  </div>
+                  <button
+                    class="text-left font-label-md text-label-md uppercase tracking-widest text-on-background border-b border-on-background w-fit hover:text-primary hover:border-primary transition-all"
+                  >
+                    Quick Add
+                  </button>
+                </div>
+              </div>
+              <!-- Suggestion 2 -->
+              <div
+                class="bg-off-white p-6 sunlight-shadow flex gap-6 group hover:translate-y-[-4px] transition-transform duration-300"
+              >
+                <div class="w-24 h-24 bg-warm-grey flex-shrink-0">
+                  <img
+                    alt="Raw Seamoss"
+                    class="w-full h-full object-cover"
+                    data-alt="Sun-dried raw purple sea moss beautifully arranged on a minimalist ceramic plate. The lighting is high-contrast and architectural, highlighting the intricate branch-like textures of the dried algae. Set against a warm stone background, the aesthetic is raw yet incredibly refined and high-end, evoking traditional vitality in a contemporary context."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyx0AnpYz-OS4akBiTow5cYngI6RpAkalRTsdqWbcZV0GOH53RMUAkT-cfrw8SC1pn8X8zfF8W5cohlD0D484HvURE5J-0WpQbY_i5bpy0mFmJibJLCzevNdULkAOhecCLnor0hfAMhuIIQzcemft1I_dfLLo-8TuAeQkO9fFm0S-d-JsYdImdf2ddS6UUXxUk5e0nRkDGt1hhWsYufsRjUDhxAEkeCtQoDT5uncM3-Keyynj6kQZ-KSirDW9JoOheql7k_DdO1KHS"
+                  />
+                </div>
+                <div class="flex flex-col justify-between py-1">
+                  <div>
+                    <h5 class="font-label-lg text-label-lg">
+                      Raw Purple Seamoss
+                    </h5>
+                    <p class="font-label-md text-label-md text-primary mt-1">
+                      28,000 TZS
+                    </p>
+                  </div>
+                  <button
+                    class="text-left font-label-md text-label-md uppercase tracking-widest text-on-background border-b border-on-background w-fit hover:text-primary hover:border-primary transition-all"
+                  >
+                    Quick Add
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Summary Sidebar -->
+        <aside
+          class="lg:col-span-4 bg-off-white p-8 md:p-10 sunlight-shadow sticky top-[140px]"
+        >
+          <h3 class="font-headline-md text-headline-md mb-8">Order Summary</h3>
+          <div class="space-y-6">
+            <div class="flex justify-between font-body-md text-body-md">
+              <span class="text-on-surface-variant">Subtotal</span>
+              <span>83,000 TZS</span>
+            </div>
+            <div class="flex justify-between font-body-md text-body-md">
+              <span class="text-on-surface-variant">Shipping Estimate</span>
+              <span>5,000 TZS</span>
+            </div>
+            <div class="h-px bg-warm-grey"></div>
+            <div
+              class="flex justify-between font-label-lg text-label-lg font-bold"
+            >
+              <span>Total</span>
+              <span class="text-lg">88,000 TZS</span>
+            </div>
+          </div>
+          <div class="mt-10 space-y-4">
+            <button
+              class="w-full bg-[#1c1b1b] text-off-white py-5 font-label-lg text-label-lg uppercase tracking-widest hover:bg-primary transition-all duration-300"
+            >
+              Proceed to Checkout
+            </button>
+            <p
+              class="font-label-md text-label-md text-center text-outline-variant italic"
+            >
+              Same-day delivery in Dar es Salaam for orders before 2 PM.
+            </p>
+          </div>
+          <!-- Trust Signals -->
+          <div class="mt-12 pt-8 border-t border-warm-grey">
+            <div class="flex flex-col gap-6">
+              <div class="flex items-center gap-4 text-on-surface-variant">
+                <span
+                  class="material-symbols-outlined text-primary"
+                  data-icon="lock"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >lock</span
+                >
+                <span class="font-label-md text-label-md"
+                  >Secure SSL Encrypted Payment</span
+                >
+              </div>
+              <div class="flex items-center gap-4 text-on-surface-variant">
+                <span
+                  class="material-symbols-outlined text-primary"
+                  data-icon="local_shipping"
+                  >local_shipping</span
+                >
+                <span class="font-label-md text-label-md"
+                  >Nationwide Delivery available</span
+                >
+              </div>
+              <div class="flex items-center gap-4 opacity-40 grayscale pt-4">
+                <span
+                  class="material-symbols-outlined text-3xl"
+                  data-icon="credit_card"
+                  >credit_card</span
+                >
+                <span
+                  class="material-symbols-outlined text-3xl"
+                  data-icon="account_balance"
+                  >account_balance</span
+                >
+                <span
+                  class="font-label-md text-label-md font-bold uppercase tracking-tighter"
+                  >M-PESA / TIGO PESA</span
+                >
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-surface-container-low w-full px-margin-mobile md:px-margin-desktop py-section-gap mt-section-gap"
+    >
+      <div
+        class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter"
+      >
+        <div class="col-span-1 md:col-span-1">
+          <h2 class="font-display-lg text-headline-lg text-primary mb-6">
+            NIA
+          </h2>
+          <p
+            class="font-body-md text-body-md text-on-surface-variant max-w-[240px]"
+          >
+            Redefining Tanzanian vitality through premium botanical nutrition.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-headline-sm text-headline-sm mb-6">Quick Links</h4>
+          <div class="flex flex-col gap-4">
+            <a
+              class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors"
+              href="#"
+              >FAQ</a
+            >
+            <a
+              class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors"
+              href="#"
+              >Contact</a
+            >
+            <a
+              class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors"
+              href="#"
+              >Shipping</a
+            >
+            <a
+              class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors"
+              href="#"
+              >Sustainability</a
+            >
+          </div>
+        </div>
+        <div>
+          <h4 class="font-headline-sm text-headline-sm mb-6">Newsletter</h4>
+          <div class="relative max-w-[280px]">
+            <input
+              class="w-full bg-transparent border-b border-outline py-2 font-body-md text-body-md focus:outline-none focus:border-primary transition-colors"
+              placeholder="Email Address"
+              type="email"
+            />
+            <button
+              class="absolute right-0 top-1/2 -translate-y-1/2 text-primary"
+            >
+              <span class="material-symbols-outlined" data-icon="arrow_forward"
+                >arrow_forward</span
+              >
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col justify-between">
+          <div>
+            <h4 class="font-headline-sm text-headline-sm mb-6">Connect</h4>
+            <div class="flex gap-4">
+              <a
+                class="text-on-surface-variant hover:text-primary transition-colors"
+                href="#"
+                >IG</a
+              >
+              <a
+                class="text-on-surface-variant hover:text-primary transition-colors"
+                href="#"
+                >FB</a
+              >
+              <a
+                class="text-on-surface-variant hover:text-primary transition-colors"
+                href="#"
+                >LI</a
+              >
+            </div>
+          </div>
+          <p
+            class="font-label-md text-label-md text-on-surface-variant mt-12 md:mt-0 opacity-60"
+          >
+            © 2024 NIA . CRAFTED IN TANZANIA.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script>
+      // Simple quantity interactivity
+      document
+        .querySelectorAll(".flex.items-center.border")
+        .forEach((container) => {
+          const buttons = container.querySelectorAll("button");
+          const countSpan = container.querySelector("span");
+
+          buttons.forEach((btn) => {
+            btn.addEventListener("click", (e) => {
+              let count = parseInt(countSpan.textContent);
+              if (e.target.textContent === "+") {
+                count++;
+              } else if (e.target.textContent === "-" && count > 1) {
+                count--;
+              }
+              countSpan.textContent = count;
+
+              // Subtle feedback
+              container.style.transform = "scale(0.98)";
+              setTimeout(() => (container.style.transform = "scale(1)"), 100);
+            });
+          });
+        });
+
+      // Simple Fade-in effect on load
+      window.addEventListener("load", () => {
+        document.body.style.opacity = "0";
+        document.body.style.transition = "opacity 0.8s ease-in-out";
+        requestAnimationFrame(() => {
+          document.body.style.opacity = "1";
+        });
+      });
+    </script>
+  </body>
+</html>

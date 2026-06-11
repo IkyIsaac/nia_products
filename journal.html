@@ -1,0 +1,705 @@
+<!doctype html>
+
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>The Journal: Afya Bora | NIA</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&amp;family=Montserrat:wght@300;400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 300,
+          "GRAD" 0,
+          "opsz" 24;
+        vertical-align: middle;
+      }
+      .sunlight-shadow {
+        box-shadow: 0 20px 40px -15px rgba(115, 92, 0, 0.08);
+      }
+      .editorial-image-hover {
+        transition: transform 0.6s cubic-bezier(0.33, 1, 0.68, 1);
+      }
+      .editorial-image-hover:hover {
+        transform: scale(1.03);
+      }
+      .glass-nav {
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+    </style>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              surface: "#fcf9f8",
+              outline: "#7f7663",
+              "inverse-on-surface": "#f3f0ef",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#fcf9f8",
+              "tertiary-fixed": "#e4e4cc",
+              "error-container": "#ffdad6",
+              "off-white": "#FFFFFF",
+              "primary-fixed-dim": "#e9c349",
+              "on-secondary-fixed-variant": "#554500",
+              "on-tertiary-fixed-variant": "#474836",
+              "on-background": "#1c1b1b",
+              "surface-variant": "#e5e2e1",
+              "primary-container": "#d4af37",
+              "on-error-container": "#93000a",
+              "on-primary-container": "#554300",
+              "surface-dim": "#dcd9d9",
+              "on-error": "#ffffff",
+              "on-tertiary-container": "#454634",
+              "surface-container-high": "#ebe7e7",
+              "on-tertiary-fixed": "#1b1d0e",
+              "warm-grey": "#E5E4E2",
+              "on-secondary-container": "#735f00",
+              "on-secondary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "secondary-fixed": "#ffe174",
+              "warm-ivory": "#FAF9F6",
+              secondary: "#705d00",
+              "outline-variant": "#d0c5af",
+              "surface-container-highest": "#e5e2e1",
+              "surface-tint": "#735c00",
+              "on-primary-fixed-variant": "#574500",
+              "on-primary": "#ffffff",
+              primary: "#735c00",
+              "on-primary-fixed": "#241a00",
+              "on-surface": "#1c1b1b",
+              "tertiary-container": "#b4b49d",
+              "primary-fixed": "#ffe088",
+              "inverse-primary": "#e9c349",
+              "secondary-fixed-dim": "#e7c433",
+              "tertiary-fixed-dim": "#c8c8b0",
+              tertiary: "#5e604d",
+              "surface-container-low": "#f6f3f2",
+              "on-surface-variant": "#4d4635",
+              "surface-container": "#f0edec",
+              background: "#fcf9f8",
+              "secondary-container": "#ffda49",
+              error: "#ba1a1a",
+              "inverse-surface": "#313030",
+              "on-secondary-fixed": "#221b00",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              "container-max": "1440px",
+              "section-gap": "120px",
+              "margin-mobile": "20px",
+              gutter: "24px",
+              "margin-desktop": "80px",
+              base: "8px",
+            },
+            fontFamily: {
+              "label-md": ["Montserrat"],
+              "display-lg": ["Playfair Display"],
+              "body-md": ["Montserrat"],
+              "headline-lg-mobile": ["Playfair Display"],
+              "headline-lg": ["Playfair Display"],
+              "label-lg": ["Montserrat"],
+              "body-lg": ["Montserrat"],
+              "headline-md": ["Playfair Display"],
+              "display-lg-mobile": ["Playfair Display"],
+            },
+            fontSize: {
+              "label-md": [
+                "12px",
+                {
+                  lineHeight: "1.2",
+                  letterSpacing: "0.05em",
+                  fontWeight: "500",
+                },
+              ],
+              "display-lg": [
+                "64px",
+                {
+                  lineHeight: "1.1",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+              "headline-lg-mobile": [
+                "32px",
+                { lineHeight: "1.2", fontWeight: "600" },
+              ],
+              "headline-lg": ["48px", { lineHeight: "1.2", fontWeight: "600" }],
+              "label-lg": [
+                "14px",
+                {
+                  lineHeight: "1.2",
+                  letterSpacing: "0.1em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+              "headline-md": ["32px", { lineHeight: "1.3", fontWeight: "500" }],
+              "display-lg-mobile": [
+                "40px",
+                { lineHeight: "1.2", fontWeight: "700" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-warm-ivory text-on-background font-body-md overflow-x-hidden">
+    <!-- Top Navigation Bar -->
+    <header
+      class="fixed top-0 left-0 w-full z-50 flex flex-col items-center justify-between px-margin-mobile md:px-margin-desktop py-base bg-off-white/80 dark:bg-inverse-surface/80 glass-nav"
+    >
+      <div class="flex items-center justify-between w-full max-w-container-max">
+        <a
+          class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-on-background dark:text-off-white"
+          href="#"
+          >NIA
+        </a>
+        <nav class="hidden md:flex items-center gap-10">
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300"
+            href="#"
+            >Shop</a
+          >
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300"
+            href="#"
+            >About</a
+          >
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300"
+            href="#"
+            >Subscription</a
+          >
+          <a
+            class="font-label-lg text-label-lg text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 transition-all duration-300"
+            href="#"
+            >Wellness</a
+          >
+        </nav>
+        <div class="flex items-center gap-6">
+          <button
+            class="material-symbols-outlined text-primary dark:text-primary-fixed"
+            data-icon="search"
+          >
+            search
+          </button>
+          <button
+            class="material-symbols-outlined text-primary dark:text-primary-fixed"
+            data-icon="person"
+          >
+            person
+          </button>
+          <button
+            class="material-symbols-outlined text-primary dark:text-primary-fixed"
+            data-icon="shopping_bag"
+          >
+            shopping_bag
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="pt-[100px]">
+      <!-- Page Header -->
+      <section
+        class="px-margin-mobile md:px-margin-desktop py-12 md:py-20 text-center max-w-container-max mx-auto"
+      >
+        <span
+          class="font-label-lg text-label-lg text-primary uppercase tracking-[0.2em] block mb-4"
+          >Wellness Journal</span
+        >
+        <h1
+          class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-background"
+        >
+          The Journal: Afya Bora.
+        </h1>
+        <p
+          class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mt-6"
+        >
+          Discover the intersection of ancient African wisdom and modern
+          nutritional science. A curated space for your vitality journey.
+        </p>
+      </section>
+      <!-- Category Bar -->
+      <section
+        class="px-margin-mobile md:px-margin-desktop mb-12 overflow-x-auto no-scrollbar"
+      >
+        <div
+          class="flex justify-center items-center gap-8 md:gap-12 min-w-max border-y border-warm-grey py-6 max-w-container-max mx-auto"
+        >
+          <button
+            class="font-label-lg text-label-lg text-primary hover:text-on-background transition-colors"
+          >
+            All Stories
+          </button>
+          <button
+            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors"
+          >
+            Recipes
+          </button>
+          <button
+            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors"
+          >
+            Science
+          </button>
+          <button
+            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors"
+          >
+            Lifestyle
+          </button>
+          <button
+            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors"
+          >
+            Community
+          </button>
+        </div>
+      </section>
+      <!-- Featured Article (Hero) -->
+      <section
+        class="px-margin-mobile md:px-margin-desktop mb-section-gap max-w-container-max mx-auto"
+      >
+        <article
+          class="group relative grid grid-cols-1 lg:grid-cols-12 gap-gutter bg-surface-container-low overflow-hidden rounded-lg"
+        >
+          <div class="lg:col-span-7 overflow-hidden h-[400px] lg:h-[600px]">
+            <img
+              alt="Featured Article Image"
+              class="w-full h-full object-cover editorial-image-hover"
+              data-alt="A high-end lifestyle photograph of a vibrant, golden-hued sea moss smoothie in a sleek crystal glass. The setting is a bright, sun-drenched modern kitchen with warm ivory tones and minimalist decor. Soft morning light creates gentle shadows on the marble countertop. The overall aesthetic is clean, luxurious, and health-focused, embodying modern African vitality."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAN9bxL-ScN-BfYjK7xuzznI0M3lCRwNTEWTwDezrQIT-JP__FSE7AQedbApyypQPn_QX0hF3utBXoEeT67TrozL5t6ziXXaZbpwaE_GYcUZ0OLn5JuKMbJvaNx3_NbulltBrLbQa6elZxc0SsZknf9RbUDbnjwxszCZJ37cxHuO5iBpRn2nz4sdBQPSphkKygP3kt4gl2C5ulpJP3J9KIAJoy_QtLV31nVvP-jbjzY7IfC3q_OCAbOTkeaC-i-hD2KBqtHh1sZB5Xq"
+            />
+          </div>
+          <div class="lg:col-span-5 flex flex-col justify-center p-8 md:p-16">
+            <span
+              class="font-label-lg text-label-lg text-primary uppercase tracking-widest mb-6 block"
+              >Featured Recipe</span
+            >
+            <h2
+              class="font-display-lg text-display-lg-mobile md:text-[48px] leading-tight text-on-background mb-8 group-hover:text-primary transition-colors"
+            >
+              The Morning Glow: 5 Seamoss Smoothie Recipes for Energy.
+            </h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant mb-10">
+              Start your day with the nutrient-dense power of the ocean. Explore
+              how Tanzania's coastal superfood can transform your daily ritual.
+            </p>
+            <a class="inline-flex items-center group/btn" href="#">
+              <span
+                class="bg-on-background text-off-white px-8 py-4 font-label-lg text-label-lg uppercase tracking-widest group-hover/btn:bg-primary transition-all duration-300"
+                >Read Article</span
+              >
+              <div
+                class="bg-primary px-4 py-4 text-off-white group-hover/btn:bg-on-background transition-all duration-300"
+              >
+                <span
+                  class="material-symbols-outlined"
+                  data-icon="arrow_forward"
+                  >arrow_forward</span
+                >
+              </div>
+            </a>
+          </div>
+        </article>
+      </section>
+      <!-- Article Grid -->
+      <section
+        class="px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto border-t border-warm-grey"
+      >
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+          <div>
+            <h2 class="font-headline-lg text-headline-lg text-on-background">
+              Latest Explorations
+            </h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant mt-2">
+              Nurturing your body through knowledge and tradition.
+            </p>
+          </div>
+          <button
+            class="mt-8 md:mt-0 font-label-lg text-label-lg text-on-background border-b border-on-background pb-1 hover:text-primary hover:border-primary transition-all"
+          >
+            View Archive
+          </button>
+        </div>
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-20 gap-x-12"
+        >
+          <!-- Card 1 -->
+          <article class="group cursor-pointer">
+            <div
+              class="relative overflow-hidden mb-8 aspect-[4/5] sunlight-shadow"
+            >
+              <img
+                alt="Natural Nutrition in Dar es Salaam"
+                class="w-full h-full object-cover editorial-image-hover"
+                data-alt="An editorial-style photograph featuring a sophisticated spread of local Tanzanian ingredients: vibrant green vegetables, fresh roots, and exotic fruits arranged on a minimalist warm-grey surface. The lighting is soft and atmospheric, highlighting natural textures. The visual style is premium and artisanal, reflecting local Dar es Salaam nutrition in a high-fashion food photography manner."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAopl-2bJMUfbj3ckwsTeKsrawJryz3_uucOp1BY4xhKLpx99I9r5irCgev_Lt7llMJMHFdygPmk9ogq_BHQIumbVRJHoOrTK7c64dtRe1kg2B4wxXartda884whtFNp9HyO53EJ8v7KhliU81quFbeV6GVzLtcWpANiniQ8lMBfm6gjjNDLcU_cVsNQ80qqYNttqGsygPQuXzI2lh8tV2M4OWOJFk3Y8wOJthS2RRuq1rNh--i30u4UVfWp61ttDovOKPkHLiuPOe"
+              />
+              <div class="absolute top-6 left-6">
+                <span
+                  class="bg-off-white/90 px-4 py-2 font-label-md text-label-md uppercase tracking-wider text-on-background backdrop-blur-md"
+                  >Lifestyle</span
+                >
+              </div>
+            </div>
+            <div class="px-2">
+              <span
+                class="font-label-md text-label-md text-primary uppercase mb-3 block"
+                >5 min read</span
+              >
+              <h3
+                class="font-headline-md text-headline-md text-on-background group-hover:text-primary transition-colors leading-snug"
+              >
+                Natural Nutrition in Dar es Salaam: A City Guide.
+              </h3>
+              <p
+                class="font-body-md text-body-md text-on-surface-variant mt-4 line-clamp-3"
+              >
+                Navigating the local markets of Dar es Salaam to find the
+                freshest, nutrient-dense ingredients for a premium wellness
+                lifestyle.
+              </p>
+            </div>
+          </article>
+          <!-- Card 2 -->
+          <article class="group cursor-pointer">
+            <div
+              class="relative overflow-hidden mb-8 aspect-[4/5] sunlight-shadow"
+            >
+              <img
+                alt="The Science of 92 Minerals"
+                class="w-full h-full object-cover editorial-image-hover"
+                data-alt="A macro photograph of sparkling sea moss crystals in a minimalist laboratory setting. Soft bokeh backgrounds of glass beakers and warm lighting create a clean, scientific yet organic feel. The color palette focuses on whites, soft golds, and deep blacks. The image evokes a sense of pharmaceutical-grade purity and natural mineral wealth."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFX3-W2DiUjblPERZ4o7oetsCTDTjL0WrnSnjP5hKJmMhlwqY6Be3EJiHXPQ9eHUn9NxUtSPeke30d-ei_BzgiyWzwwtkm7cfwGVat3aHL4CZMEvLe7FDjFYIR-jPjFGY4lOX8Ejn8PbDVwWhRg2xVd6ZcRC2sXv171sIfQr3pMLVWeJz2CYd9Kd0-BaQLY1GzkXgw2jA7dxi94Yx52t2ONwZ8_SvRwb8ltkpZbLdcD5WVxdfpkBMIAqEOTh4eHgSpOcbcW2qD_j9E"
+              />
+              <div class="absolute top-6 left-6">
+                <span
+                  class="bg-off-white/90 px-4 py-2 font-label-md text-label-md uppercase tracking-wider text-on-background backdrop-blur-md"
+                  >Science</span
+                >
+              </div>
+            </div>
+            <div class="px-2">
+              <span
+                class="font-label-md text-label-md text-primary uppercase mb-3 block"
+                >12 min read</span
+              >
+              <h3
+                class="font-headline-md text-headline-md text-on-background group-hover:text-primary transition-colors leading-snug"
+              >
+                The Science of 92 Minerals: Why Sea Moss is Medicine.
+              </h3>
+              <p
+                class="font-body-md text-body-md text-on-surface-variant mt-4 line-clamp-3"
+              >
+                A deep dive into the molecular composition of nature's most
+                complete superfood and its impact on cellular health.
+              </p>
+            </div>
+          </article>
+          <!-- Card 3 -->
+          <article class="group cursor-pointer">
+            <div
+              class="relative overflow-hidden mb-8 aspect-[4/5] sunlight-shadow"
+            >
+              <img
+                alt="African Wellness Traditions"
+                class="w-full h-full object-cover editorial-image-hover"
+                data-alt="A portrait of a serene African woman practicing yoga during sunrise in a lush, minimalist outdoor setting. The lighting is ethereal and warm, with golden hour glows highlighting her movement. The aesthetic is one of quiet power, luxury wellness, and deep connection to tradition. High-contrast blacks and warm ivories define the color space."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_Zlw7ZWuFC--T_O-aE7zQA6xP0428NFSyDO2FrB3CUOxdMTvzcmfxjUE7Y6I05WfIAe3OhERrP_I7j64_Or3rMQmFbXELDSWGiFzJCpeUTBCtFaUuceDBkHjgWLuYPaa5I0zoJ6ZOG5FTO0jh-hpEIAYDZM9s5nMLGv28xjPnwclfJVVke7InhwCtER2IGzS6pNylYqAusHnASiDBoMaaTY3DAfsx_AYFGVPgP2O3HkYrKyA2-wPoQNWWyMHjAbYyj_5PKXg-lLF8"
+              />
+              <div class="absolute top-6 left-6">
+                <span
+                  class="bg-off-white/90 px-4 py-2 font-label-md text-label-md uppercase tracking-wider text-on-background backdrop-blur-md"
+                  >Tradition</span
+                >
+              </div>
+            </div>
+            <div class="px-2">
+              <span
+                class="font-label-md text-label-md text-primary uppercase mb-3 block"
+                >8 min read</span
+              >
+              <h3
+                class="font-headline-md text-headline-md text-on-background group-hover:text-primary transition-colors leading-snug"
+              >
+                African Wellness Traditions: Rituals of the Coast.
+              </h3>
+              <p
+                class="font-body-md text-body-md text-on-surface-variant mt-4 line-clamp-3"
+              >
+                Rediscovering the holistic practices used by generations across
+                the Swahili coast to maintain balance and longevity.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- Newsletter Section -->
+      <section class="bg-inverse-surface py-section-gap">
+        <div
+          class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center"
+        >
+          <div class="max-w-3xl mx-auto">
+            <span
+              class="font-label-lg text-label-lg text-primary-fixed uppercase tracking-widest block mb-6"
+              >The Vitality List</span
+            >
+            <h2
+              class="font-display-lg text-display-lg-mobile md:text-display-lg text-off-white mb-8"
+            >
+              Weekly insight into the art of living well.
+            </h2>
+            <p class="font-body-lg text-body-lg text-surface-variant/80 mb-12">
+              Join 10,000+ others receiving curated nutritional science and
+              luxury wellness inspiration directly to their inbox.
+            </p>
+            <form
+              class="flex flex-col md:flex-row gap-4 items-stretch justify-center"
+            >
+              <input
+                class="bg-transparent border-b border-warm-grey/30 text-off-white px-6 py-4 focus:ring-0 focus:border-primary-fixed w-full md:w-[400px] outline-none font-body-md"
+                placeholder="Your email address"
+                type="email"
+              />
+              <button
+                class="bg-primary-fixed text-on-primary-fixed font-label-lg text-label-lg uppercase tracking-widest px-12 py-4 hover:bg-off-white transition-all duration-300"
+                type="submit"
+              >
+                Subscribe
+              </button>
+            </form>
+            <p
+              class="font-label-md text-label-md text-surface-variant/40 mt-6 italic"
+            >
+              Respecting your privacy. Unsubscribe at any time.
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- Secondary Grid: More Stories -->
+      <section
+        class="px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto"
+      >
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+          <article class="flex flex-col md:flex-row gap-8 items-center group">
+            <div
+              class="w-full md:w-1/2 aspect-square overflow-hidden rounded-lg"
+            >
+              <img
+                alt="Plant-based Meal"
+                class="w-full h-full object-cover editorial-image-hover"
+                data-alt="A top-down editorial shot of a meticulously plated vegan meal featuring traditional African grains and colorful vegetables. The plate is artisan ceramic, sitting on a dark wooden table. Lighting is dramatic and focused, creating a high-end restaurant feel. The mood is sophisticated and celebrates the artistry of healthy eating."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2_BZCZajcfgczO-xjC3e4ybQTD7_668WrxbYY9U1yNazHvRA00W9_xz0bBnnQwuSgJoaAREnOa9DJTYqKFqeGaBv7ZPbSrVKAZgSUGDaYWuzP8QXMk9TMbvIE6TY3cxPevKOXHSfAeLluG-ePWpeaqQJBNO2ct6g3e5I7ernDvibKF7mhItNhKOo0FCr5e2EFWXle2n37jm2nkeBPiQL1Q_TyALQxdL9LXqQp-uq3aUdBj3RinsvazPkIIMeNBUcAIjBwki6pdXQR"
+              />
+            </div>
+            <div class="w-full md:w-1/2">
+              <span
+                class="font-label-md text-label-md text-primary uppercase mb-2 block"
+                >Recipes</span
+              >
+              <h4
+                class="font-headline-md text-[24px] text-on-background group-hover:text-primary transition-colors"
+              >
+                7 Plant-Based Staples of the Serengeti.
+              </h4>
+              <p class="font-body-md text-body-md text-on-surface-variant mt-4">
+                Discover the energy-dense plants that have fueled travelers
+                across the plains for centuries.
+              </p>
+              <a
+                class="inline-block mt-6 font-label-lg text-label-lg text-on-background uppercase tracking-wider border-b border-on-background"
+                href="#"
+                >Read More</a
+              >
+            </div>
+          </article>
+          <article class="flex flex-col md:flex-row gap-8 items-center group">
+            <div
+              class="w-full md:w-1/2 aspect-square overflow-hidden rounded-lg"
+            >
+              <img
+                alt="Fitness Ritual"
+                class="w-full h-full object-cover editorial-image-hover"
+                data-alt="A minimalist photograph of high-end wooden fitness equipment in a bright, modern studio. Large windows show a hint of tropical greenery outside. The interior is dominated by warm ivories and natural materials. The lighting is soft and diffused, creating a serene and aspirational atmosphere for a luxury wellness brand."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0jdANr5PvsH2pjlzynfQYlPXf0fC67z5es9CSOecitgQu-0PQ6xawRa9uZMkOAIm5Z6iAYoYW-vzPqoOZhHhKRwI3aHA9yjGrb6gv-FOZt_wMBn0jP67QgENvOrecsktSU4KHa_lUmIXNHwP32HKWLzluXhVp-WJQN4vwHlMAviqcnKunR8PWs0hyKMUJrdQP-P0Y4m1eeb-JVFtbKdGEvf6HIDAv7mLSY8GMP8K05-T5KgtacSY_XoHjfdI6-ESGDPtMRrtyZIdA"
+              />
+            </div>
+            <div class="w-full md:w-1/2">
+              <span
+                class="font-label-md text-label-md text-primary uppercase mb-2 block"
+                >Lifestyle</span
+              >
+              <h4
+                class="font-headline-md text-[24px] text-on-background group-hover:text-primary transition-colors"
+              >
+                The Vitality Reset: A 3-Day Digital Detox.
+              </h4>
+              <p class="font-body-md text-body-md text-on-surface-variant mt-4">
+                A guide to disconnecting from the noise and reconnecting with
+                your internal rhythm in a busy world.
+              </p>
+              <a
+                class="inline-block mt-6 font-label-lg text-label-lg text-on-background uppercase tracking-wider border-b border-on-background"
+                href="#"
+                >Read More</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="w-full px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter bg-surface-container-low dark:bg-inverse-surface border-t border-warm-grey"
+    >
+      <div class="md:col-span-1">
+        <span
+          class="font-display-lg text-headline-lg text-primary dark:text-primary-fixed"
+          >NIA
+        </span>
+        <p class="font-body-md text-body-md text-on-surface-variant mt-6 pr-4">
+          Empowering your wellness through the synergy of modern science and
+          African tradition.
+        </p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h5
+          class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface mb-4"
+        >
+          Explore
+        </h5>
+        <a
+          class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+          href="#"
+          >Shop All</a
+        >
+        <a
+          class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+          href="#"
+          >Our Story</a
+        >
+        <a
+          class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+          href="#"
+          >Scientific Research</a
+        >
+        <a
+          class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+          href="#"
+          >The Journal</a
+        >
+      </div>
+      <div class="flex flex-col gap-4">
+        <h5
+          class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface mb-4"
+        >
+          Support
+        </h5>
+        <a
+          class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+          href="#"
+          >FAQ</a
+        >
+        <a
+          class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+          href="#"
+          >Contact</a
+        >
+        <a
+          class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+          href="#"
+          >Shipping</a
+        >
+        <a
+          class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300"
+          href="#"
+          >Sustainability</a
+        >
+      </div>
+      <div class="flex flex-col gap-6">
+        <h5
+          class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface mb-4"
+        >
+          Social
+        </h5>
+        <div class="flex gap-4">
+          <a
+            class="w-10 h-10 rounded-full border border-warm-grey flex items-center justify-center text-on-surface hover:bg-primary hover:text-off-white transition-all"
+            href="#"
+          >
+            <span class="material-symbols-outlined text-sm" data-icon="share"
+              >share</span
+            >
+          </a>
+          <a
+            class="w-10 h-10 rounded-full border border-warm-grey flex items-center justify-center text-on-surface hover:bg-primary hover:text-off-white transition-all"
+            href="#"
+          >
+            <span
+              class="material-symbols-outlined text-sm"
+              data-icon="photo_camera"
+              >photo_camera</span
+            >
+          </a>
+          <a
+            class="w-10 h-10 rounded-full border border-warm-grey flex items-center justify-center text-on-surface hover:bg-primary hover:text-off-white transition-all"
+            href="#"
+          >
+            <span class="material-symbols-outlined text-sm" data-icon="videocam"
+              >videocam</span
+            >
+          </a>
+        </div>
+        <p
+          class="font-label-md text-label-md text-on-surface-variant/60 mt-4 uppercase tracking-tighter"
+        >
+          © 2024 NIA . CRAFTED IN TANZANIA.
+        </p>
+      </div>
+    </footer>
+    <script>
+      // Micro-interactions for smooth header reveal
+      let lastScrollTop = 0;
+      const header = document.querySelector("header");
+
+      window.addEventListener(
+        "scroll",
+        () => {
+          let scrollTop =
+            window.pageYOffset || document.documentElement.scrollTop;
+          if (scrollTop > lastScrollTop && scrollTop > 100) {
+            header.style.transform = "translateY(-100%)";
+          } else {
+            header.style.transform = "translateY(0)";
+          }
+          lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+        },
+        false,
+      );
+
+      // Hover effect for image magnification logic is already handled by CSS transitions
+    </script>
+  </body>
+</html>

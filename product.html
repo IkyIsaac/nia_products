@@ -1,0 +1,757 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Nia Nutrition | Seamoss Gel</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              surface: "#fcf9f8",
+              outline: "#7f7663",
+              "inverse-on-surface": "#f3f0ef",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#fcf9f8",
+              "tertiary-fixed": "#e4e4cc",
+              "error-container": "#ffdad6",
+              "off-white": "#FFFFFF",
+              "primary-fixed-dim": "#e9c349",
+              "on-secondary-fixed-variant": "#554500",
+              "on-tertiary-fixed-variant": "#474836",
+              "on-background": "#1c1b1b",
+              "surface-variant": "#e5e2e1",
+              "primary-container": "#d4af37",
+              "on-error-container": "#93000a",
+              "on-primary-container": "#554300",
+              "surface-dim": "#dcd9d9",
+              "on-error": "#ffffff",
+              "on-tertiary-container": "#454634",
+              "surface-container-high": "#ebe7e7",
+              "on-tertiary-fixed": "#1b1d0e",
+              "warm-grey": "#E5E4E2",
+              "on-secondary-container": "#735f00",
+              "on-secondary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "secondary-fixed": "#ffe174",
+              "warm-ivory": "#FAF9F6",
+              secondary: "#705d00",
+              "outline-variant": "#d0c5af",
+              "surface-container-highest": "#e5e2e1",
+              "surface-tint": "#735c00",
+              "on-primary-fixed-variant": "#574500",
+              "on-primary": "#ffffff",
+              primary: "#735c00",
+              "on-primary-fixed": "#241a00",
+              "on-surface": "#1c1b1b",
+              "tertiary-container": "#b4b49d",
+              "primary-fixed": "#ffe088",
+              "inverse-primary": "#e9c349",
+              "secondary-fixed-dim": "#e7c433",
+              "tertiary-fixed-dim": "#c8c8b0",
+              tertiary: "#5e604d",
+              "surface-container-low": "#f6f3f2",
+              "on-surface-variant": "#4d4635",
+              "surface-container": "#f0edec",
+              background: "#fcf9f8",
+              "secondary-container": "#ffda49",
+              error: "#ba1a1a",
+              "inverse-surface": "#313030",
+              "on-secondary-fixed": "#221b00",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              "container-max": "1440px",
+              "section-gap": "120px",
+              "margin-mobile": "20px",
+              gutter: "24px",
+              "margin-desktop": "80px",
+              base: "8px",
+            },
+            fontFamily: {
+              "label-md": ["Montserrat"],
+              "display-lg": ["Playfair Display"],
+              "body-md": ["Montserrat"],
+              "headline-lg-mobile": ["Playfair Display"],
+              "headline-lg": ["Playfair Display"],
+              "label-lg": ["Montserrat"],
+              "body-lg": ["Montserrat"],
+              "headline-md": ["Playfair Display"],
+              "display-lg-mobile": ["Playfair Display"],
+            },
+            fontSize: {
+              "label-md": [
+                "12px",
+                {
+                  lineHeight: "1.2",
+                  letterSpacing: "0.05em",
+                  fontWeight: "500",
+                },
+              ],
+              "display-lg": [
+                "64px",
+                {
+                  lineHeight: "1.1",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+              "headline-lg-mobile": [
+                "32px",
+                { lineHeight: "1.2", fontWeight: "600" },
+              ],
+              "headline-lg": ["48px", { lineHeight: "1.2", fontWeight: "600" }],
+              "label-lg": [
+                "14px",
+                {
+                  lineHeight: "1.2",
+                  letterSpacing: "0.1em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+              "headline-md": ["32px", { lineHeight: "1.3", fontWeight: "500" }],
+              "display-lg-mobile": [
+                "40px",
+                { lineHeight: "1.2", fontWeight: "700" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .sunlight-shadow {
+        box-shadow: 0 20px 40px -10px rgba(115, 92, 0, 0.08);
+      }
+      .editorial-grid {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 24px;
+      }
+      input[type="radio"]:checked + label {
+        border-color: #1c1b1b;
+        background-color: #f0edec;
+      }
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 300,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-warm-ivory text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container"
+  >
+    <!-- Top Navigation -->
+    <nav
+      class="fixed top-0 left-0 w-full z-50 flex flex-col items-center justify-between px-margin-mobile md:px-margin-desktop py-base bg-off-white/80 backdrop-blur-xl"
+    >
+      <div class="max-w-container-max w-full flex items-center justify-between">
+        <div
+          class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-on-background"
+        >
+          NIA
+        </div>
+        <div class="hidden md:flex gap-8 items-center">
+          <a
+            class="font-label-lg text-label-lg text-primary border-b-2 border-primary pb-1 transition-all duration-300"
+            href="#"
+            >Shop</a
+          >
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all duration-300"
+            href="#"
+            >About</a
+          >
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all duration-300"
+            href="#"
+            >Subscription</a
+          >
+          <a
+            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all duration-300"
+            href="#"
+            >Wellness</a
+          >
+        </div>
+        <div class="flex items-center gap-6">
+          <span
+            class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors"
+            >search</span
+          >
+          <span
+            class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors"
+            >person</span
+          >
+          <div class="relative cursor-pointer group">
+            <span
+              class="material-symbols-outlined group-hover:text-primary transition-colors"
+              >shopping_bag</span
+            >
+            <span
+              class="absolute -top-1 -right-1 bg-primary text-off-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold"
+              >1</span
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main
+      class="pt-32 pb-section-gap max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop"
+    >
+      <!-- Product Hero Section -->
+      <section class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-start">
+        <!-- Left: Gallery -->
+        <div class="md:col-span-7 grid grid-cols-1 gap-4">
+          <div class="aspect-[4/5] bg-warm-grey overflow-hidden group">
+            <img
+              alt="Nia Nutrition Seamoss Gel Main"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              data-alt="A premium clear glass jar of raw Seamoss gel resting on a minimalist stone pedestal. The lighting is soft and golden, evocative of a high-end Tanzanian spa. A sprig of fresh key lime sits beside the jar, emphasizing natural purity. The background is a clean, warm ivory wall with subtle architectural shadows, creating a serene and luxurious wellness atmosphere."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdX2mXKq5zec_fzHUAUS7JGs05iPVKxuyXRPlbjJD6C33pFZSJGwV8YqWufUKyOPVxxCeWFxGTLVZop1IQBDaVzgbEKYRZ--mL8zwVyrOKU2aF96M8jt18bpRdgHX57RjgMaL7UTFqeSSPNr6zywjxRzQxmC3kj7RS2CMBsSgZLdHrh0hiuOyaHIs6iDm9FGMS_a-3NQxJwCDwzOyly2MDy_GdGoW4h1XECNJmnH-RoO2QeHtS3flasA6sD8G60SEtQy_rLw7NNwsa"
+            />
+          </div>
+          <div class="grid grid-cols-3 gap-4">
+            <div class="aspect-square bg-warm-grey overflow-hidden">
+              <img
+                alt="Detail 1"
+                class="w-full h-full object-cover"
+                data-alt="Close up shot of golden Seamoss gel being scooped with a polished wooden spoon. The texture is smooth and translucent, catching the morning light. The composition is tight and artistic, focusing on the organic quality of the product. The color palette consists of soft golds, warm ambers, and clean whites, reflecting the Modern African Vitality aesthetic."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0wzfkl9O-AzLzFInea_xopKmgYNTfuwUTPXjxUBxzEuxGjAk2vg6DcFGlKbMGrBt1EL5rf2X2gL1r7HtEgVsKnQrba7n2xlhC4cmh-bmpK-uC9cXMUc0XmBnv4iYTsmdDkgRmvOjxdeuyP1RI5ci_KphPmYDzRr3r-WbJq6ZkOkSe0W-hm-vhQJIuouB5fsoJqQXnGcAXPvpXXANJPqETDM7kzK2TjUSYkIV8ogCA57Acj5Dn2x5BpD9ceHJo_hV4hiEj3pz_xa8k"
+              />
+            </div>
+            <div class="aspect-square bg-warm-grey overflow-hidden">
+              <img
+                alt="Detail 2"
+                class="w-full h-full object-cover"
+                data-alt="A lifestyle product shot showing Nia Nutrition Seamoss Gel integrated into a modern breakfast setting. A glass bowl of fresh fruit and a green smoothie sit on a light-colored wooden table. Sunlight streams through a nearby window, creating a vibrant and energetic mood. The image communicates a high-end, healthy lifestyle suitable for a premium wellness brand."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUs-4ajFMV5vP51FAklEjoGT9N6n2hbuaz8F4-MXJ-CCEcrxvLB22BTK_OD_16DvuOMWZCszcVZKxNKirKWU7zGNWRkLTK9hhGUsOROpika1w0Fp9785ooYxPX5fJaJTgy0U2ZIHoETNrIiHpUUPki-yRr9gRUhwXkI_7JWaUYiuoMvq4f-Y9xcCr112DNYClK8fj5TzT93QArLYM2gLV7MrOok7x1acrOFXY2tomNbtETDog6r19Q_CVpee1_F7CCMyME2i1KOCRg"
+              />
+            </div>
+            <div class="aspect-square bg-warm-grey overflow-hidden">
+              <img
+                alt="Detail 3"
+                class="w-full h-full object-cover"
+                data-alt="Top down view of organic ingredients including fresh sliced key limes and raw dried seamoss on a textured ceramic plate. The lighting is bright and high-contrast, emphasizing the freshness of the raw materials. The style is minimalist-editorial, with plenty of whitespace and a sophisticated natural color palette of greens, tans, and creams."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA45hEThAtn5JEF--ePCaoiTPVeo5g0_ZLykxnBTFidPXF_nQdNR_xCFbfVyXizj49W64elzLDhzfZEYR5nGZtrgjIHCjatmAla3cMLw81bD8F8wedabZmCV4WHecCap4nCIV1ajt4AktkxgJ1DLVDJINO2vpb4B3aCL5gA9eOptwJaKesFWiQKPtEIkz79q3z9fCLQcPuKmC80cMfnJ3jij5aKyJn01j6MM0erVQ1HmvcuqyxHtBDT3hzLhH1nXroMgdOScVluj-NE"
+              />
+            </div>
+          </div>
+        </div>
+        <!-- Right: Purchase Controls -->
+        <div class="md:col-span-5 md:sticky md:top-32 space-y-8">
+          <div>
+            <h1
+              class="font-display-lg text-display-lg-mobile md:text-headline-lg mb-2"
+            >
+              Seamoss Gel
+            </h1>
+            <p
+              class="font-label-lg text-label-lg text-outline mb-6 tracking-widest"
+            >
+              PURE TANZANIAN VITALITY
+            </p>
+            <div class="font-label-lg text-[24px] font-bold">50,000 TZS</div>
+          </div>
+          <div class="space-y-4">
+            <p class="font-label-lg text-label-lg">SELECT RITUAL</p>
+            <!-- One Time Purchase -->
+            <div class="relative">
+              <input
+                checked=""
+                class="sr-only peer"
+                id="one_time"
+                name="purchase_option"
+                type="radio"
+              />
+              <label
+                class="flex items-center justify-between p-6 border border-warm-grey cursor-pointer transition-all duration-300 hover:border-on-background peer-checked:border-on-background peer-checked:bg-surface-container"
+                for="one_time"
+              >
+                <span class="flex flex-col">
+                  <span class="font-label-lg text-label-lg"
+                    >ONE-TIME PURCHASE</span
+                  >
+                  <span class="font-body-md text-sm text-outline"
+                    >Single 500ml Jar</span
+                  >
+                </span>
+                <span class="font-label-lg text-label-lg">50,000 TZS</span>
+              </label>
+            </div>
+            <!-- Subscription -->
+            <div class="relative">
+              <input
+                class="sr-only peer"
+                id="subscription"
+                name="purchase_option"
+                type="radio"
+              />
+              <label
+                class="flex items-center justify-between p-6 border border-warm-grey cursor-pointer transition-all duration-300 hover:border-on-background peer-checked:border-on-background peer-checked:bg-surface-container"
+                for="subscription"
+              >
+                <span class="flex flex-col">
+                  <span class="font-label-lg text-label-lg"
+                    >THE DAILY RITUAL</span
+                  >
+                  <span class="font-body-md text-sm text-outline"
+                    >Monthly subscription, 15% off</span
+                  >
+                </span>
+                <span class="font-label-lg text-label-lg text-primary"
+                  >42,500 TZS</span
+                >
+              </label>
+              <div
+                class="absolute -top-2 right-4 bg-primary text-off-white text-[10px] px-2 py-0.5 font-bold uppercase tracking-tighter"
+              >
+                Recommended
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-4">
+            <button
+              class="w-full bg-on-background text-off-white py-5 font-label-lg text-label-lg tracking-widest uppercase hover:bg-primary transition-all duration-300 active:scale-[0.98]"
+            >
+              Add to Bag
+            </button>
+            <button
+              class="w-full border border-on-background text-on-background py-5 font-label-lg text-label-lg tracking-widest uppercase flex items-center justify-center gap-2 hover:bg-on-background hover:text-off-white transition-all duration-300 active:scale-[0.98]"
+            >
+              <span class="material-symbols-outlined text-[18px]">chat</span>
+              WhatsApp Inquiry
+            </button>
+          </div>
+          <div class="pt-8 space-y-4">
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-primary"
+                >verified_user</span
+              >
+              <span class="font-label-lg text-label-lg"
+                >Lab Tested for Purity</span
+              >
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-primary"
+                >local_shipping</span
+              >
+              <span class="font-label-lg text-label-lg"
+                >Same-day Delivery in Dar es Salaam</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Benefits Section -->
+      <section class="mt-section-gap">
+        <div class="text-center mb-16">
+          <h2 class="font-display-lg text-headline-md md:text-headline-lg mb-4">
+            Power of 92 Minerals
+          </h2>
+          <p class="max-w-2xl mx-auto font-body-lg text-outline">
+            Our wild-harvested seamoss contains almost every mineral the human
+            body needs to thrive. A foundation for longevity and holistic
+            health.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+          <div class="p-8 bg-off-white sunlight-shadow text-center space-y-4">
+            <span
+              class="material-symbols-outlined text-primary text-4xl"
+              style="font-variation-settings: &quot;FILL&quot; 1"
+              >bolt</span
+            >
+            <h3 class="font-label-lg text-label-lg uppercase">
+              Sustained Energy
+            </h3>
+            <p class="font-body-md text-sm text-outline">
+              Rich in Iron and B-vitamins for a natural morning lift without the
+              caffeine crash.
+            </p>
+          </div>
+          <div class="p-8 bg-off-white sunlight-shadow text-center space-y-4">
+            <span
+              class="material-symbols-outlined text-primary text-4xl"
+              style="font-variation-settings: &quot;FILL&quot; 1"
+              >shield_watch</span
+            >
+            <h3 class="font-label-lg text-label-lg uppercase">
+              Immune Fortress
+            </h3>
+            <p class="font-body-md text-sm text-outline">
+              High potassium chloride content helps resolve inflammation and
+              strengthens defenses.
+            </p>
+          </div>
+          <div class="p-8 bg-off-white sunlight-shadow text-center space-y-4">
+            <span
+              class="material-symbols-outlined text-primary text-4xl"
+              style="font-variation-settings: &quot;FILL&quot; 1"
+              >auto_awesome</span
+            >
+            <h3 class="font-label-lg text-label-lg uppercase">Radiant Skin</h3>
+            <p class="font-body-md text-sm text-outline">
+              Nature's collagen—supports skin elasticity, hair growth, and nail
+              strength from within.
+            </p>
+          </div>
+          <div class="p-8 bg-off-white sunlight-shadow text-center space-y-4">
+            <span
+              class="material-symbols-outlined text-primary text-4xl"
+              style="font-variation-settings: &quot;FILL&quot; 1"
+              >cognition</span
+            >
+            <h3 class="font-label-lg text-label-lg uppercase">
+              Mental Clarity
+            </h3>
+            <p class="font-body-md text-sm text-outline">
+              Magnesium and Potassium support brain function and emotional
+              equilibrium.
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- Ingredients Section -->
+      <section
+        class="mt-section-gap grid grid-cols-1 md:grid-cols-2 gap-gutter items-center bg-inverse-surface text-off-white p-margin-mobile md:p-20"
+      >
+        <div class="space-y-6">
+          <h2 class="font-display-lg text-headline-lg">Purely Sourced</h2>
+          <p class="font-body-lg opacity-80">
+            We believe in transparency. No fillers, no preservatives—just the
+            essence of the Indian Ocean and the Tanzanian earth.
+          </p>
+          <ul class="space-y-4">
+            <li class="flex items-center gap-4">
+              <span class="w-1.5 h-1.5 bg-primary-fixed rounded-full"></span>
+              <span class="font-label-lg text-label-lg"
+                >PURE TANZANIAN SEAMOSS</span
+              >
+            </li>
+            <li class="flex items-center gap-4">
+              <span class="w-1.5 h-1.5 bg-primary-fixed rounded-full"></span>
+              <span class="font-label-lg text-label-lg">ALKALINE WATER</span>
+            </li>
+            <li class="flex items-center gap-4">
+              <span class="w-1.5 h-1.5 bg-primary-fixed rounded-full"></span>
+              <span class="font-label-lg text-label-lg">ORGANIC KEY LIME</span>
+            </li>
+          </ul>
+        </div>
+        <div class="aspect-video bg-surface-variant overflow-hidden">
+          <img
+            alt="Sourcing"
+            class="w-full h-full object-cover grayscale brightness-75 hover:grayscale-0 transition-all duration-1000"
+            data-alt="A cinematic underwater shot of raw Seamoss growing in the crystal clear turquoise waters off the coast of Zanzibar. The sunlight filters through the surface in beautiful rays, illuminating the golden-brown fronds of the moss. The mood is deep, pure, and untouched, emphasizing the wild-harvested origin of Nia Nutrition's products in a luxurious editorial style."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3h9TcQdkqmdsbtNG6TMYGEAkC6l4UPsPU6Vj8UoV9Kn1BgkS5cFxMFSF1rdk-Bfb4AMpMXH-lpulXYElJNzBi43WEau-V9KLPK7uIESTIgYcezkEBB7CN-lLcUxoELo4la_CrvZxTQv8YPyPjxlbNsHPKG1Be09DkxUeu8ueW9-V1-GMr3qwVzJrT6hTyzgJOJ1Cb-JTQl-N-E1dz0noB0wQ7ymtDqTBFdvnzFUKFxwUn41u-eqVC8koTZ-9WKA5IvlpsaL5giPYd"
+          />
+        </div>
+      </section>
+      <!-- How to Use Section -->
+      <section class="mt-section-gap">
+        <div
+          class="flex flex-col md:flex-row justify-between items-end gap-6 mb-12"
+        >
+          <div class="max-w-xl">
+            <h2 class="font-display-lg text-headline-lg mb-4">
+              The Daily Ritual
+            </h2>
+            <p class="font-body-lg text-outline">
+              A simple transition into high-performance living. Incorporate two
+              tablespoons daily into your routine.
+            </p>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+          <div class="space-y-4">
+            <div class="font-display-lg text-primary text-6xl opacity-20">
+              01
+            </div>
+            <h3
+              class="font-label-lg text-label-lg uppercase border-b border-warm-grey pb-2"
+            >
+              Morning Smoothies
+            </h3>
+            <p class="font-body-md text-outline">
+              Blend into your favorite fruit or green smoothie for an immediate
+              mineral infusion and silky texture.
+            </p>
+          </div>
+          <div class="space-y-4">
+            <div class="font-display-lg text-primary text-6xl opacity-20">
+              02
+            </div>
+            <h3
+              class="font-label-lg text-label-lg uppercase border-b border-warm-grey pb-2"
+            >
+              Breakfast Bowls
+            </h3>
+            <p class="font-body-md text-outline">
+              Stir into warm porridge or top off your yogurt and granola. It
+              dissolves seamlessly into hot or cold foods.
+            </p>
+          </div>
+          <div class="space-y-4">
+            <div class="font-display-lg text-primary text-6xl opacity-20">
+              03
+            </div>
+            <h3
+              class="font-label-lg text-label-lg uppercase border-b border-warm-grey pb-2"
+            >
+              Direct Intake
+            </h3>
+            <p class="font-body-md text-outline">
+              Clean and subtly citrusy. Enjoy two tablespoons directly from the
+              jar for maximum bioavailability.
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- Trust Section (Testimonials) -->
+      <section class="mt-section-gap">
+        <h2 class="font-display-lg text-headline-lg text-center mb-16">
+          Safari ya Afya
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+          <div class="bg-surface-container p-12 flex flex-col justify-between">
+            <div>
+              <div class="flex gap-1 text-primary mb-6">
+                <span
+                  class="material-symbols-outlined"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >star</span
+                >
+                <span
+                  class="material-symbols-outlined"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >star</span
+                >
+                <span
+                  class="material-symbols-outlined"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >star</span
+                >
+                <span
+                  class="material-symbols-outlined"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >star</span
+                >
+                <span
+                  class="material-symbols-outlined"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >star</span
+                >
+              </div>
+              <p class="font-display-lg text-headline-md italic mb-8">
+                "Since starting the subscription, my energy levels throughout
+                the workday have transformed. It's become my non-negotiable
+                morning start."
+              </p>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-16 h-16 rounded-full overflow-hidden bg-warm-grey">
+                <img
+                  alt="Fatima"
+                  class="w-full h-full object-cover"
+                  data-alt="A professional Black African woman in her 30s with a confident and radiant expression. She is wearing a modern, minimalist linen outfit in a light cream color. The setting is a bright, sun-filled office with greenery in the background. The photo has a high-quality, editorial lifestyle feel, emphasizing health, success, and vitality."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMvGVHarPE3A-10StdsTKGZsJNrZ5uGe7e9dfsuTVdwjrS7iQWrN9E4T81OB7cZFafxpG0UpcDNcTjlqOgcVujypF5jVGlkcFXJvnxTlvO_tPATkmAIPryomuEss3N4mHTY-8MInviOg11aH01wabN94XOCvIjjNe6P3Np-tQnHtIA4K8-cYtfFZPBTVRtQF_b9V9JuabCazUpv6g4jAo-5c2-NnxecYns9yu422dwyLErrvU7-bXVOvKapD9qb1zSpaMbuykN9xkn"
+                />
+              </div>
+              <div>
+                <p class="font-label-lg text-label-lg">FATIMA M.</p>
+                <p class="font-body-md text-xs text-outline">
+                  ARCHITECT, DAR ES SALAAM
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-surface-container p-12 flex flex-col justify-between">
+            <div>
+              <div class="flex gap-1 text-primary mb-6">
+                <span
+                  class="material-symbols-outlined"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >star</span
+                >
+                <span
+                  class="material-symbols-outlined"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >star</span
+                >
+                <span
+                  class="material-symbols-outlined"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >star</span
+                >
+                <span
+                  class="material-symbols-outlined"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >star</span
+                >
+                <span
+                  class="material-symbols-outlined"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >star</span
+                >
+              </div>
+              <p class="font-display-lg text-headline-md italic mb-8">
+                "Finally a premium Tanzanian brand that delivers on its promise.
+                The skin glow is real. My whole family is now on Nia."
+              </p>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-16 h-16 rounded-full overflow-hidden bg-warm-grey">
+                <img
+                  alt="David"
+                  class="w-full h-full object-cover"
+                  data-alt="A charismatic Black African man in his late 30s with a clean-cut, sophisticated look. He is dressed in high-end casual attire and is smiling warmly towards the camera. The background is a modern, stylish home kitchen. The lighting is soft and natural, suggesting a premium and healthy lifestyle. The image captures the essence of refined, modern vitality."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuABfpVYEKV21RbdrPdDZDweiL3eIee9HcZ44QqwYL08I5KuT3B0ufh6d785ns6KSRRHd3jPrjMtGK-oocI0RwQs_e9Ck5b82_UQM2FEeUFYSCCvbQoQYVHMTL0ZU7ATo04vYDrjFUKTCSzUtgGQr2CMrd3e0m7Z2rWuyWeVCuCmreHxBxwT9jKPVeftZDWgCGPT6KOILTMYQIarIHiJOwPj5XiPprNBAgxSeLn-5dvIDqTzwD4rp8vkPKX8NqAuW4A7V-6LVWJDzd_X"
+                />
+              </div>
+              <div>
+                <p class="font-label-lg text-label-lg">DAVID K.</p>
+                <p class="font-body-md text-xs text-outline">ENTREPRENEUR</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="w-full px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter bg-surface-container-low"
+    >
+      <div class="space-y-6">
+        <div class="font-display-lg text-headline-lg text-primary">NIA</div>
+        <p class="font-body-md text-on-surface-variant">
+          Elevating Tanzanian wellness through modern nutrition and ancestral
+          wisdom.
+        </p>
+      </div>
+      <div class="space-y-4">
+        <h4 class="font-label-lg text-label-lg font-bold">SHOP</h4>
+        <div class="flex flex-col gap-2">
+          <a
+            class="font-body-md text-on-surface-variant hover:text-primary transition-colors"
+            href="#"
+            >Seamoss Gel</a
+          >
+          <a
+            class="font-body-md text-on-surface-variant hover:text-primary transition-colors"
+            href="#"
+            >Herbal Infusions</a
+          >
+          <a
+            class="font-body-md text-on-surface-variant hover:text-primary transition-colors"
+            href="#"
+            >Bundles</a
+          >
+          <a
+            class="font-body-md text-on-surface-variant hover:text-primary transition-colors"
+            href="#"
+            >Gift Cards</a
+          >
+        </div>
+      </div>
+      <div class="space-y-4">
+        <h4 class="font-label-lg text-label-lg font-bold">INFO</h4>
+        <div class="flex flex-col gap-2">
+          <a
+            class="font-body-md text-on-surface-variant hover:text-primary transition-colors"
+            href="#"
+            >FAQ</a
+          >
+          <a
+            class="font-body-md text-on-surface-variant hover:text-primary transition-colors"
+            href="#"
+            >Contact</a
+          >
+          <a
+            class="font-body-md text-on-surface-variant hover:text-primary transition-colors"
+            href="#"
+            >Shipping</a
+          >
+          <a
+            class="font-body-md text-on-surface-variant hover:text-primary transition-colors"
+            href="#"
+            >Sustainability</a
+          >
+        </div>
+      </div>
+      <div class="space-y-6">
+        <h4 class="font-label-lg text-label-lg font-bold">NEWSLETTER</h4>
+        <div class="relative">
+          <input
+            class="w-full bg-transparent border-b border-outline py-2 focus:outline-none focus:border-on-background transition-colors placeholder:text-outline/50"
+            placeholder="Email Address"
+            type="email"
+          />
+          <button class="absolute right-0 bottom-2 text-primary">
+            <span class="material-symbols-outlined">arrow_forward</span>
+          </button>
+        </div>
+        <p
+          class="text-[10px] uppercase tracking-widest text-on-surface-variant"
+        >
+          © 2024 NIA . CRAFTED IN TANZANIA.
+        </p>
+      </div>
+    </footer>
+    <script>
+      // Simple Interaction logic
+      document
+        .querySelectorAll('input[name="purchase_option"]')
+        .forEach((radio) => {
+          radio.addEventListener("change", (e) => {
+            const priceDisplay = document.querySelector(
+              ".font-label-lg.text-\\[24px\\]",
+            );
+            if (e.target.id === "subscription") {
+              priceDisplay.textContent = "42,500 TZS";
+              priceDisplay.classList.add("text-primary");
+            } else {
+              priceDisplay.textContent = "50,000 TZS";
+              priceDisplay.classList.remove("text-primary");
+            }
+          });
+        });
+
+      // Add to Bag effect
+      const addToBagBtn = document.querySelector("button.bg-on-background");
+      addToBagBtn.addEventListener("click", () => {
+        addToBagBtn.textContent = "Added to Ritual";
+        addToBagBtn.classList.replace("bg-on-background", "bg-primary");
+        setTimeout(() => {
+          addToBagBtn.textContent = "Add to Bag";
+          addToBagBtn.classList.replace("bg-primary", "bg-on-background");
+        }, 2000);
+      });
+    </script>
+  </body>
+</html>

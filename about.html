@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Our Story | Aureate Wellness</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .editorial-line {
+            width: 1px;
+            background: linear-gradient(to bottom, transparent, #735c00, transparent);
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .text-balance {
+            text-wrap: balance;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#4d4635",
+                        "surface-tint": "#735c00",
+                        "primary": "#735c00",
+                        "on-tertiary-fixed": "#00174b",
+                        "surface-container-high": "#eae8e3",
+                        "tertiary": "#415ba4",
+                        "tertiary-fixed": "#dbe1ff",
+                        "inverse-surface": "#30312e",
+                        "surface-bright": "#fbf9f4",
+                        "secondary": "#5f5e5e",
+                        "secondary-container": "#e5e2e1",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "outline": "#7f7663",
+                        "on-tertiary-container": "#254188",
+                        "background": "#fbf9f4",
+                        "on-secondary-fixed-variant": "#474646",
+                        "primary-fixed-dim": "#e9c349",
+                        "on-surface": "#1b1c19",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "on-error": "#ffffff",
+                        "primary-container": "#d4af37",
+                        "surface-container-lowest": "#ffffff",
+                        "off-white": "#FFFFFF",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#d0c5af",
+                        "error": "#ba1a1a",
+                        "soft-beige": "#F2E8CF",
+                        "secondary-fixed": "#e5e2e1",
+                        "error-container": "#ffdad6",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#ffe088",
+                        "on-primary-fixed-variant": "#574500",
+                        "on-background": "#1b1c19",
+                        "surface-variant": "#e4e2dd",
+                        "surface-dim": "#dbdad5",
+                        "inverse-on-surface": "#f2f1ec",
+                        "surface-container-highest": "#e4e2dd",
+                        "warm-grey": "#E5E5E1",
+                        "on-secondary-container": "#656464",
+                        "warm-ivory": "#FAF9F6",
+                        "inverse-primary": "#e9c349",
+                        "surface": "#fbf9f4",
+                        "surface-container": "#f0eee9",
+                        "tertiary-fixed-dim": "#b4c5ff",
+                        "surface-container-low": "#f5f3ee",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#27438a",
+                        "on-primary-fixed": "#241a00",
+                        "tertiary-container": "#97b0ff",
+                        "on-primary-container": "#554300"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-tablet": "40px",
+                        "margin-mobile": "20px",
+                        "container-max": "1440px",
+                        "margin-desktop": "80px",
+                        "gutter": "24px",
+                        "section-gap": "120px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"],
+                        "headline-lg": ["EB Garamond"],
+                        "headline-md": ["EB Garamond"],
+                        "body-md": ["Hanken Grotesk"],
+                        "display-lg": ["EB Garamond"],
+                        "display-lg-mobile": ["EB Garamond"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.03em", "fontWeight": "500"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="docked full-width top-0 sticky z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-xl transition-colors duration-500 hover:bg-surface shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-6 max-w-container-max mx-auto">
+<div class="flex items-center gap-8">
+<a class="font-headline-lg text-headline-lg text-primary dark:text-primary-fixed tracking-tight" href="#">Aureate Wellness</a>
+<div class="hidden md:flex gap-6">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Shop</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Subscription</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Education</a>
+<a class="font-label-md text-label-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1" href="#">Our Story</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary p-2 hover:bg-surface-container-low transition-all duration-300 rounded-full" data-icon="person">person</button>
+<button class="material-symbols-outlined text-primary p-2 hover:bg-surface-container-low transition-all duration-300 rounded-full" data-icon="shopping_bag">shopping_bag</button>
+<button class="md:hidden material-symbols-outlined text-primary" data-icon="menu">menu</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Banner -->
+<section class="relative h-[921px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="" class="w-full h-full object-cover grayscale-[20%] brightness-[0.85]" data-alt="A serene, high-resolution landscape of a pristine rocky coastline where wild seamoss grows naturally. The lighting is soft morning gold, casting gentle shadows across the translucent turquoise water. The overall aesthetic is minimalist and luxurious, following a palette of warm ivory and deep gold, evoking a sense of ancient wellness and modern purity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSLV6b4Ewd-K7XMxoLJHDsqq1-ebJJ6BrKDCfJlBhZPKnSnximwIr-SVVryeMYfgQocOenosItTX7zst9GlVF65LOcdBSh3kELPLFvuqWQDkO_ULaHLvDak2srLxOPVLYtaA6g-7XX3L-Vv1tdNPxmWV6F_i4Z5mwiLxU8JqZBlV7_-vyF-RbTyS8wMYXnaSab4jrmyQD-bjkIhKgFvWfWdozXbGw6cNTxU2EOweWtkrOuYvSbie2Qc0WUhGDKBdTz6pctdvfQOe2b"/>
+<div class="absolute inset-0 bg-gradient-to-b from-black/20 to-surface/20"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-6 tracking-tight">Elegance in Longevity</h1>
+<p class="font-body-lg text-body-lg text-white/90 max-w-2xl mx-auto italic">Crafting a new standard for wildcrafted nutrition, rooted in the ocean's silent wisdom.</p>
+</div>
+</section>
+<!-- Founder Story Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto overflow-hidden">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 relative group">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden">
+<img alt="" class="w-full h-full object-cover scale-105 group-hover:scale-100 transition-transform duration-700" data-alt="A sophisticated editorial portrait of a founder in a minimalist, sun-drenched studio. The person is dressed in high-end, neutral-toned linen, looking thoughtfully away from the camera. The lighting is soft and diffused, highlighting natural skin textures and a sense of calm authority. The background is a clean warm-ivory wall with a single organic shadow from a palm leaf." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuuDVck0VuqQdP0A6bXIngplho9JL6HytYPGJwo0OstJuEXF1OHRYDsXrZ475AmvPXe0brYFrQoXn4MjzdCRjoza_NArT2_jZtBff4zMvJJET9qKfn4blt_MwqAgG2lE5iapuWp8cWvTkXR1S4SXLpxifD46Nn36SXDO9-fUqHBczZSlAFeJVkEWvJyZ_mlbmMqqcGR0E-DnqGYYrRjM7dSLFYvbjRk5VeK3T8RVtJmF_hBotYjo2QBrsw1ZUa5YgUhlzrxD0fmtPA"/>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-primary p-8 hidden md:block">
+<span class="font-headline-md text-headline-md text-on-primary italic">The Visionary</span>
+</div>
+</div>
+<div class="md:col-span-6 md:col-start-7 mt-12 md:mt-0">
+<div class="flex items-center gap-4 mb-8">
+<div class="editorial-line h-12"></div>
+<span class="font-label-md text-label-md text-primary tracking-[0.2em] uppercase">The Genesis</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg mb-8 leading-tight">Founded on the belief that luxury is found in nature's purest forms.</h2>
+<div class="space-y-6 text-on-surface-variant font-body-md text-lg">
+<p>Aureate Wellness began not in a boardroom, but on the rugged coastlines of the Atlantic. It started with a simple question: why has the most potent nutritional source on Earth been relegated to cluttered shelves and mass-market compromises?</p>
+<p>Our founder sought to bridge the gap between ancient wildcrafting traditions and the sophisticated lifestyle of the modern individual. We believe that what you put into your body should be as considered as the art on your walls.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Brand Journey Timeline -->
+<section class="bg-surface-container-low py-section-gap">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-24">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary">The Aureate Path</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16 relative">
+<!-- Journey Item 1 -->
+<div class="flex flex-col items-center text-center space-y-6">
+<div class="w-16 h-16 rounded-full border border-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary" data-icon="waves">waves</span>
+</div>
+<h3 class="font-headline-md text-headline-md">Discovery</h3>
+<p class="font-body-md text-on-surface-variant max-w-xs">Two years spent documenting the world's most mineral-dense seamoss habitats, prioritizing ecological harmony over yield.</p>
+</div>
+<!-- Journey Item 2 -->
+<div class="flex flex-col items-center text-center space-y-6">
+<div class="w-16 h-16 rounded-full border border-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary" data-icon="biotech">biotech</span>
+</div>
+<h3 class="font-headline-md text-headline-md">Refinement</h3>
+<p class="font-body-md text-on-surface-variant max-w-xs">Perfecting a cold-extraction process that preserves the delicate ionic mineral structure without synthetic additives.</p>
+</div>
+<!-- Journey Item 3 -->
+<div class="flex flex-col items-center text-center space-y-6">
+<div class="w-16 h-16 rounded-full border border-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h3 class="font-headline-md text-headline-md">The Standard</h3>
+<p class="font-body-md text-on-surface-variant max-w-xs">Launching Aureate Wellness—a curated ecosystem of longevity products designed for the discerning few.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission & Philosophy: Bento Grid -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-8 bg-surface-container-highest p-12 md:p-20 flex flex-col justify-center relative overflow-hidden">
+<div class="relative z-10">
+<span class="font-label-md text-label-md text-primary mb-6 block tracking-widest">PHILOSOPHY</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-lg mb-8 italic">Bio-Availability Meets Bio-Beauty</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">We don't just harvest; we curate. Every jar of Aureate is a testament to the fact that peak performance and aesthetic grace are one and the same. Our wildcrafted seamoss is sun-dried and spring-water hydrated, ensuring every molecule is recognized by your body.</p>
+</div>
+<div class="absolute -right-20 -bottom-20 opacity-10">
+<span class="material-symbols-outlined text-[300px]" data-icon="spa">spa</span>
+</div>
+</div>
+<div class="md:col-span-4 grid grid-rows-2 gap-gutter">
+<div class="bg-soft-beige/30 p-10 flex flex-col justify-end">
+<span class="font-headline-md text-headline-md mb-2">100% Wildcrafted</span>
+<p class="font-body-md text-on-surface-variant">Zero pool-grown compromises. Pure oceanic minerals.</p>
+</div>
+<div class="bg-primary p-10 flex flex-col justify-end">
+<span class="font-headline-md text-headline-md mb-2 text-on-primary">B-Corp Pending</span>
+<p class="font-body-md text-on-primary/80">Regenerative harvesting that leaves the ocean better than we found it.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Lifestyle Gallery -->
+<section class="pb-section-gap">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+<div class="aspect-square relative overflow-hidden group">
+<img alt="" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[2s]" data-alt="Close-up of a glass of amber-toned liquid with gold leaf accents on a marble surface. Soft sunlight creates caustic reflections through the glass. The mood is opulent, minimalist, and serene, emphasizing high-end wellness rituals." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiLgOa1NleRRTRX1kwQ9txbg09oojx8Xif9EiaKaQ99F02ws8kVGlLnqzO9AR-NvRnE_PCI6M_IdfuEArDo5sRGWaym8UXF72dbSEnBN1X_U8LtXWlqrP8XjOukPGvXJGRZK-h8tc_R6A7O1F29Dzmtjv5T0UfdJ6g_s7nf_JPcVYpwnw62eqcdt3YAveFrTccxP1DomsSpc2f5BUAHZnkBqIsa5ZEEKleDKFXXqIWS8QM8T7pl61Mj0xPbCeM4PwRJeLi4gLRHqnK"/>
+</div>
+<div class="aspect-square relative overflow-hidden group">
+<img alt="" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[2s]" data-alt="Macro photography of raw, golden-hued wildcrafted seamoss drying on a natural wooden tray. The texture is intricate and translucent. Warm lighting highlights the organic, crystalline structure of the moss." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTpar0DN5PlkAW4nYQkB52HHhRHxcYs7bo4xBdoTJF_kdQVdfKg6zzQ7EMzQZd_5aACsoc2QHdSNf9M6e0KnIDDTO-voZAXGURsehpuMpOmjBFLh94Gkfjc4mEDGpxnclUbb9e5vAFWjGIzdny7nWKM_DeQZ9IpJlY-c_rJm4RGgwQMDE09HisWe0gBUn72JIfEkGsnD0iTugjLWG3JPsWSYtiKNs0lzTLk7m4ZluhO_Ok0eh51T2l4tj6QQcMdDBk80nZp_tuhTaS"/>
+</div>
+<div class="aspect-square relative overflow-hidden group">
+<img alt="" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[2s]" data-alt="A minimalist bathroom setting with a single elegant jar of Aureate Seamoss Gel sitting on a limestone counter. Beside it, a single sprig of eucalyptus in a thin glass vase. Morning light streams through a frosted window." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCw8TId-5V6le7hvO-vOd6x5tl6Imi1YfqLykcboWQssa0uI01qdschwfqr_RorjLCYZC36Doh0MpKXst8YBZh-ywfKZN5alljMvtIi64n2sA5nyBigFq63OgUSKuJBKnY3b5A-Q2kAJRn3AkAH7OOurybiyijSkMdePBd_tzC_6uD_Dun2iB2stMt0QfQwAQPRnU6G0_4cv88WZEyPK3Wt80bFV3h3Xy_S5GdVTlxewTwiMzyGnxuSiSAzl8g4g4eF2mSoFL866Wcz"/>
+</div>
+<div class="aspect-square relative overflow-hidden group">
+<img alt="" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[2s]" data-alt="An overhead shot of a morning wellness ritual: a leather journal, a gold spoon with translucent gel, and a ceramic cup of white tea on a pristine linen tablecloth. The colors are muted beiges, golds, and off-whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvrk-knEPZuLekh2_xsxv58wPMLYjue6GZcduKaDt0KrTyqMw0a7TuzmSi6BJek5L1h1cpZS6uKoslKXGOydpx0XWrppOMBEpbWjJkaKHm99dmu2MII_RPhM6LPtjX4eD7kW_MNrqViVhydBzMKYqblhswlL5vL4vEbTaq9FeNlDDvAAAJxM9CDxV99fITm1-IpDQK48y-e4uPTHP2B4S1WUsDZfuxr7lhsbZhuG0kS71i4rnqFA0zI7qUvUy6cDRMMduS4Xcr1hob"/>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-gap px-margin-mobile text-center">
+<div class="max-w-3xl mx-auto">
+<span class="font-label-md text-label-md text-primary mb-6 block tracking-[0.3em]">BEGIN YOUR JOURNEY</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-10 text-balance">Invest in the most precious commodity you own.</h2>
+<div class="flex flex-col md:flex-row gap-6 justify-center">
+<a class="inline-block bg-on-surface text-surface px-12 py-5 font-label-md text-label-md hover:bg-primary transition-all duration-300 group" href="#">
+                        Shop the Collection 
+                        <span class="material-symbols-outlined ml-2 group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a class="inline-block border border-outline px-12 py-5 font-label-md text-label-md hover:bg-surface-container transition-all duration-300" href="#">
+                        View Subscriptions
+                    </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-inverse-surface border-t border-outline-variant dark:border-outline">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<a class="font-headline-md text-headline-md text-primary dark:text-primary-fixed block mb-6" href="#">Aureate Wellness</a>
+<p class="font-body-md text-on-surface-variant dark:text-surface-variant mb-8">Elevated Longevity through Wildcrafted Seamoss.</p>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface dark:text-inverse-on-surface mb-6 uppercase tracking-widest">Connect</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Instagram</a></li>
+<li><a class="font-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Journal</a></li>
+<li><a class="font-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Wholesale</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface dark:text-inverse-on-surface mb-6 uppercase tracking-widest">Legal</h4>
+<ul class="space-y-4">
+<li><a class="font-label-md text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-label-md text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="font-label-md text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Shipping &amp; Returns</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface dark:text-inverse-on-surface mb-6 uppercase tracking-widest">Join the Circle</h4>
+<form class="flex flex-col gap-4">
+<input class="bg-transparent border-b border-outline focus:border-primary outline-none py-2 text-on-surface font-body-md" placeholder="Your email" type="email"/>
+<button class="font-label-md text-label-md text-primary hover:opacity-70 text-left transition-opacity" type="submit">Subscribe</button>
+</form>
+</div>
+</div>
+<div class="px-margin-mobile md:px-margin-desktop pb-12 max-w-container-max mx-auto text-center">
+<p class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant opacity-60">© 2024 Aureate Wellness. Elevated Longevity through Wildcrafted Seamoss.</p>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for scroll fade-in effects
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section > div').forEach(el => {
+                el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+                observer.observe(el);
+            });
+        });
+
+        // Smooth scroll to top for footer copyright if needed (as per instructions)
+        document.querySelector('.footer-copyright')?.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Daily Ritual | NIA NUTRITION</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#fcf9f8",
+                    "outline": "#7f7663",
+                    "inverse-on-surface": "#f3f0ef",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#fcf9f8",
+                    "tertiary-fixed": "#e4e4cc",
+                    "error-container": "#ffdad6",
+                    "off-white": "#FFFFFF",
+                    "primary-fixed-dim": "#e9c349",
+                    "on-secondary-fixed-variant": "#554500",
+                    "on-tertiary-fixed-variant": "#474836",
+                    "on-background": "#1c1b1b",
+                    "surface-variant": "#e5e2e1",
+                    "primary-container": "#d4af37",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#554300",
+                    "surface-dim": "#dcd9d9",
+                    "on-error": "#ffffff",
+                    "on-tertiary-container": "#454634",
+                    "surface-container-high": "#ebe7e7",
+                    "on-tertiary-fixed": "#1b1d0e",
+                    "warm-grey": "#E5E4E2",
+                    "on-secondary-container": "#735f00",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed": "#ffe174",
+                    "warm-ivory": "#FAF9F6",
+                    "secondary": "#705d00",
+                    "outline-variant": "#d0c5af",
+                    "surface-container-highest": "#e5e2e1",
+                    "surface-tint": "#735c00",
+                    "on-primary-fixed-variant": "#574500",
+                    "on-primary": "#ffffff",
+                    "primary": "#735c00",
+                    "on-primary-fixed": "#241a00",
+                    "on-surface": "#1c1b1b",
+                    "tertiary-container": "#b4b49d",
+                    "primary-fixed": "#ffe088",
+                    "inverse-primary": "#e9c349",
+                    "secondary-fixed-dim": "#e7c433",
+                    "tertiary-fixed-dim": "#c8c8b0",
+                    "tertiary": "#5e604d",
+                    "surface-container-low": "#f6f3f2",
+                    "on-surface-variant": "#4d4635",
+                    "surface-container": "#f0edec",
+                    "background": "#fcf9f8",
+                    "secondary-container": "#ffda49",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#313030",
+                    "on-secondary-fixed": "#221b00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1440px",
+                    "section-gap": "120px",
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "margin-desktop": "80px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "label-md": ["Montserrat"],
+                    "display-lg": ["Playfair Display"],
+                    "body-md": ["Montserrat"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"],
+                    "label-lg": ["Montserrat"],
+                    "body-lg": ["Montserrat"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "label-md": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "label-lg": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .sunlight-shadow {
+            box-shadow: 0 20px 40px -10px rgba(115, 92, 0, 0.08);
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .reveal { opacity: 0; transform: translateY(20px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-warm-ivory text-on-background selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 flex flex-col items-center justify-between px-margin-mobile md:px-margin-desktop py-base bg-off-white/80 dark:bg-inverse-surface/80 glass-nav">
+<div class="w-full max-w-container-max flex items-center justify-between">
+<div class="flex items-center gap-gutter">
+<a class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-on-background dark:text-off-white" href="#">NIA NUTRITION</a>
+<div class="hidden md:flex gap-8">
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300" href="#">Shop</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300" href="#">About</a>
+<a class="font-label-lg text-label-lg text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1" href="#">Subscription</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300" href="#">Wellness</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="search">search</span>
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="person">person</span>
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="shopping_bag">shopping_bag</span>
+</div>
+</div>
+</nav>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="px-margin-mobile md:px-margin-desktop mb-section-gap max-w-container-max mx-auto">
+<div class="relative grid grid-cols-1 md:grid-cols-12 gap-gutter items-center min-h-[716px]">
+<div class="md:col-span-6 z-10 reveal">
+<span class="font-label-lg text-label-lg text-primary uppercase tracking-[0.2em] mb-4 block">The Daily Ritual</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-6">Wellness on Autopilot.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg mb-10">Experience the effortless vitality of Tanzania’s finest Seamoss, delivered directly to your sanctuary. Subscribe to consistency, unlock premium savings, and let health become your second nature.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-inverse-surface text-off-white px-10 py-4 font-label-lg text-label-lg uppercase hover:bg-primary transition-all duration-300 active:scale-[0.98]">Explore Tiers</button>
+<button class="border border-inverse-surface text-on-background px-10 py-4 font-label-lg text-label-lg uppercase hover:bg-warm-grey transition-all duration-300">How it Works</button>
+</div>
+</div>
+<div class="md:col-span-6 h-[400px] md:h-[600px] relative reveal" style="transition-delay: 200ms;">
+<div class="absolute inset-0 bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover mix-blend-multiply opacity-90 scale-105 transition-transform duration-[2000ms] hover:scale-100" data-alt="A luxurious, high-end close-up of premium Tanzanian Seamoss gel in a minimalist glass jar. The scene is bathed in warm, soft sunlight creating elongated shadows against a textured warm ivory background. Gold accents from a nearby metallic spoon catch the light, emphasizing a refined, boutique wellness aesthetic that feels organic and vital." src="https://lh3.googleusercontent.com/aida-public/AB6AXuConjuzFbW-Gp79ZoLIT24MrFdldvEvzcZs9WzbGYMg3509ngY4j4qwD7-EqWk3bx1U6-c0ru8q58AYnA5yFNWb7FjUz-s-xlLZVrhYz40I1DyCbhi84HA-FvL7SGWBkV2KvksH6jw3H2TiU0gG2_gcKXXpkhUTM2xDX8piFPd6_AayiWKC599-abww74ASqjbHYafhAUTSsOKAdOXJXA5Dp6sh3mUYxo9ADbQzVxMFp17HiEq2MSGAY4w71OeKdaoaBlEQpX3tnHm9"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-off-white p-8 sunlight-shadow hidden md:block">
+<p class="font-display-lg text-headline-md text-primary">15%</p>
+<p class="font-label-md text-label-md uppercase text-on-surface-variant">Savings for Life</p>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works Section -->
+<section class="bg-surface-container-low py-section-gap px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto text-center mb-16 reveal">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-4">The Seamless Journey</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Three steps to a lifetime of vitality.</p>
+</div>
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-16">
+<div class="text-center group reveal" style="transition-delay: 100ms;">
+<div class="w-16 h-16 bg-off-white text-primary rounded-full flex items-center justify-center mx-auto mb-6 sunlight-shadow group-hover:bg-primary group-hover:text-off-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl" data-icon="inventory_2">inventory_2</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Select your product</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Choose from our curated range of raw gold or purple Seamoss, or our signature infused gels.</p>
+</div>
+<div class="text-center group reveal" style="transition-delay: 200ms;">
+<div class="w-16 h-16 bg-off-white text-primary rounded-full flex items-center justify-center mx-auto mb-6 sunlight-shadow group-hover:bg-primary group-hover:text-off-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl" data-icon="calendar_today">calendar_today</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Choose your frequency</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Weekly, bi-weekly, or monthly. Tailor your delivery to match your personal wellness rhythm.</p>
+</div>
+<div class="text-center group reveal" style="transition-delay: 300ms;">
+<div class="w-16 h-16 bg-off-white text-primary rounded-full flex items-center justify-center mx-auto mb-6 sunlight-shadow group-hover:bg-primary group-hover:text-off-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Receive &amp; Thrive</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Open your sanctuary to freshly harvested vitality. Manage, pause, or skip at any time.</p>
+</div>
+</div>
+</section>
+<!-- Subscription Tiers -->
+<section class="px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="text-center mb-16 reveal">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-4">Subscription Tiers</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Choose the pace of your transformation.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Weekly -->
+<div class="bg-off-white p-10 sunlight-shadow hover:scale-[1.02] transition-transform duration-300 reveal flex flex-col">
+<span class="font-label-md text-label-md text-primary uppercase mb-4">The Enthusiast</span>
+<h3 class="font-headline-md text-headline-md mb-2">Weekly</h3>
+<div class="flex items-baseline gap-2 mb-6">
+<span class="font-label-lg text-label-lg font-bold">45,000 TZS</span>
+<span class="text-on-surface-variant text-sm">/ delivery</span>
+</div>
+<div class="border-t border-warm-grey pt-6 mb-8 flex-grow">
+<ul class="space-y-4">
+<li class="flex items-center gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check">check</span>
+                                20% Life-time Savings
+                            </li>
+<li class="flex items-center gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check">check</span>
+                                Free Express Shipping
+                            </li>
+<li class="flex items-center gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check">check</span>
+                                Early Harvest Access
+                            </li>
+</ul>
+</div>
+<button class="w-full py-4 border border-on-background font-label-lg text-label-lg uppercase hover:bg-on-background hover:text-off-white transition-all">Subscribe Now</button>
+</div>
+<!-- Bi-Weekly (Most Popular) -->
+<div class="bg-inverse-surface text-off-white p-10 sunlight-shadow hover:scale-[1.02] transition-transform duration-300 relative overflow-hidden reveal" style="transition-delay: 150ms;">
+<div class="absolute top-0 right-0 bg-primary px-4 py-1 font-label-md text-label-md text-on-primary-container">MOST POPULAR</div>
+<span class="font-label-md text-label-md text-primary-fixed uppercase mb-4">The Balanced</span>
+<h3 class="font-headline-md text-headline-md mb-2 text-off-white">Bi-Weekly</h3>
+<div class="flex items-baseline gap-2 mb-6">
+<span class="font-label-lg text-label-lg font-bold">82,000 TZS</span>
+<span class="text-surface-variant text-sm">/ delivery</span>
+</div>
+<div class="border-t border-surface-variant/20 pt-6 mb-8">
+<ul class="space-y-4">
+<li class="flex items-center gap-2 font-body-md text-body-md text-surface-variant">
+<span class="material-symbols-outlined text-primary-fixed text-sm" data-icon="check">check</span>
+                                15% Savings Included
+                            </li>
+<li class="flex items-center gap-2 font-body-md text-body-md text-surface-variant">
+<span class="material-symbols-outlined text-primary-fixed text-sm" data-icon="check">check</span>
+                                Monthly Wellness Workshop
+                            </li>
+<li class="flex items-center gap-2 font-body-md text-body-md text-surface-variant">
+<span class="material-symbols-outlined text-primary-fixed text-sm" data-icon="check">check</span>
+                                Recipe E-Book Series
+                            </li>
+</ul>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary-container font-label-lg text-label-lg uppercase hover:bg-primary-fixed-dim transition-all">Subscribe Now</button>
+</div>
+<!-- Monthly -->
+<div class="bg-off-white p-10 sunlight-shadow hover:scale-[1.02] transition-transform duration-300 reveal flex flex-col" style="transition-delay: 300ms;">
+<span class="font-label-md text-label-md text-primary uppercase mb-4">The Ritualist</span>
+<h3 class="font-headline-md text-headline-md mb-2">Monthly</h3>
+<div class="flex items-baseline gap-2 mb-6">
+<span class="font-label-lg text-label-lg font-bold">155,000 TZS</span>
+<span class="text-on-surface-variant text-sm">/ delivery</span>
+</div>
+<div class="border-t border-warm-grey pt-6 mb-8 flex-grow">
+<ul class="space-y-4">
+<li class="flex items-center gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check">check</span>
+                                10% Constant Savings
+                            </li>
+<li class="flex items-center gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check">check</span>
+                                Sustainable Glass Jars
+                            </li>
+<li class="flex items-center gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check">check</span>
+                                Eco-Packaging Priority
+                            </li>
+</ul>
+</div>
+<button class="w-full py-4 border border-on-background font-label-lg text-label-lg uppercase hover:bg-on-background hover:text-off-white transition-all">Subscribe Now</button>
+</div>
+</div>
+</section>
+<!-- Benefits Grid -->
+<section class="bg-surface py-section-gap px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-section-gap items-center">
+<div class="reveal">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-8">Elevate Your Lifestyle</h2>
+<div class="grid grid-cols-1 gap-8">
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="workspace_premium">workspace_premium</span>
+<div>
+<h4 class="font-label-lg text-label-lg uppercase mb-2">Exclusive Workshops</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Join quarterly virtual retreats with Tanzania's leading nutritional experts and holistic healers.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="savings">savings</span>
+<div>
+<h4 class="font-label-lg text-label-lg uppercase mb-2">15% Perpetual Savings</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Inflation-proof pricing. Your subscription price remains locked for the duration of your journey.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="priority_high">priority_high</span>
+<div>
+<h4 class="font-label-lg text-label-lg uppercase mb-2">Early Harvest Access</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Receive priority fulfillment from our exclusive harvest lots before they reach the general shop.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative reveal" style="transition-delay: 200ms;">
+<div class="aspect-square bg-warm-grey overflow-hidden sunlight-shadow">
+<img class="w-full h-full object-cover" data-alt="A serene, high-aesthetic photo of a woman practicing yoga in a sun-drenched, minimalist studio in Dar es Salaam. The room features warm wooden floors, soft linen curtains, and organic clay pots. The lighting is ethereal and high-key, reflecting a lifestyle of luxury, health, and calm vitality consistent with the Nia Nutrition brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDlAC46PHXv1sWw2a5LDERZWoBEKrX4g_NmXTmNE3u87M4xbx1Hs1EYSJrjLicRmXHPbFtIt9heafVSahtfGV7Df6ZlBcrk-V6NKBeCM2xAdHpXFF2MDhkN1RGU6myEtxJ7kJ3Ogs9mDNggVjZ69SXOnAq9AY_05GRgHfQTl45fZYmN-iQp5ahfhiElLU6JDluwsu5AZpkrGllSk4welHLQLZFYtKGgoBnnpLBiCXEsf6xnRe7C8R0u8M3mF-yc5l3pc5Pm2eVwMZ3"/>
+</div>
+<div class="absolute -top-10 -right-10 w-48 h-48 bg-tertiary-fixed rounded-full mix-blend-multiply opacity-50 -z-10 animate-pulse"></div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto overflow-hidden">
+<div class="text-center mb-16 reveal">
+<span class="font-label-lg text-label-lg text-primary uppercase tracking-[0.2em] mb-4 block">Safari ya Afya</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg">Shared Journeys</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="p-12 bg-off-white sunlight-shadow reveal" style="transition-delay: 100ms;">
+<div class="flex gap-1 mb-6 text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-display-lg text-headline-md italic mb-8">"Since starting The Daily Ritual, my morning routine has transformed. The energy is sustained, clean, and undeniable. It's truly medical-grade luxury."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-warm-grey">
+<img class="w-full h-full object-cover" data-alt="Portrait of an elegant woman with a radiant smile, showcasing glowing skin and healthy energy. The background is a soft-focus, minimalist luxury interior with neutral tones and natural materials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR4FwbJJ_2KcPnlqbi4n6VV_VRkbjjZdBxfEzL-m6NYWoaMt3PpObv-99xes39V_POuw15sRCvmAaNdJ6tmlQcpArj9xQ_qY9JERdY_llTUTVa4JjUaw0dJ5ofjpu4OXt4txSEz6y1SfDaY6A6m4OQ4lT9_1yifkCJDxXFX8ppCbJZ5AafJqh8dxYTK1SSXh_kvzaC_8XE_a9Ta4nsBT3bxcgYI4c1SUBIIHcj5trX2tvGpk2lc9_uOLOtLNvc_2yXAleCOp0KPfdm"/>
+</div>
+<div>
+<p class="font-label-lg text-label-lg">Fatuma M.</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Subscriber for 14 Months</p>
+</div>
+</div>
+</div>
+<div class="p-12 bg-off-white sunlight-shadow reveal" style="transition-delay: 200ms;">
+<div class="flex gap-1 mb-6 text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-display-lg text-headline-md italic mb-8">"Sustainability is as important to me as the nutrients. NIA Nutrition's commitment to Tanzanian coastal communities makes every jar feel like a gift back to the earth."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-warm-grey">
+<img class="w-full h-full object-cover" data-alt="Portrait of a sophisticated man in a modern, light-filled office. He exudes a sense of professional success and balanced wellness. The style is clean, sharp, and minimalist, using a palette of whites, creams, and subtle gold tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB89-ABOtHUocKZt6vCWw1mi50BJ8jCmHvM2XIQcGRKmn4QsMaT2KNGszxbUyI72eireQ4AtoMdQXazELqhRsif35QAhkAFLTCdCxel2rdl7c-dzXJFddLFEnoWRQqBcZ1BRgQsADpJUVD_NIunOfPeIGlVyFcILS_Z2zvAF8EtPzmWdZ2YVxIKvnSkGkW3PXF53UQJAdRXqB34PrY7ZlALlPBdyng27mXvKNhPxdsWWeIGo7lbsgEzjLqT6PZL1U0nLuuUHjywxgXW"/>
+</div>
+<div>
+<p class="font-label-lg text-label-lg">Joseph K.</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Subscriber for 8 Months</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto reveal">
+<div class="bg-primary-container text-on-primary-container p-16 md:p-24 text-center relative overflow-hidden">
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, #000 1px, transparent 0); background-size: 40px 40px;"></div>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-8 relative z-10">Begin Your Ritual Today.</h2>
+<p class="font-body-lg text-body-lg mb-12 max-w-2xl mx-auto relative z-10">Join thousands of people who have automated their wellness journey. No commitments, total flexibility, pure vitality.</p>
+<button class="bg-inverse-surface text-off-white px-12 py-5 font-label-lg text-label-lg uppercase hover:scale-[1.05] transition-all duration-300 relative z-10 sunlight-shadow">Get Started</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter bg-surface-container-low dark:bg-inverse-surface">
+<div class="col-span-1 md:col-span-2">
+<a class="font-display-lg text-headline-lg text-primary dark:text-primary-fixed mb-8 block" href="#">NIA NUTRITION</a>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm mb-8">Crafting the future of African wellness through precision nutrition and traditional wisdom.</p>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase">© 2024 NIA NUTRITION. CRAFTED IN TANZANIA.</p>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm mb-6">Service</h4>
+<ul class="space-y-4">
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300" href="#">FAQ</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300" href="#">Contact</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300" href="#">Shipping</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300" href="#">Sustainability</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm mb-6">Newsletter</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Receive exclusive health insights and early product drops.</p>
+<div class="flex border-b border-on-surface-variant pb-2">
+<input class="bg-transparent border-none focus:ring-0 font-body-md text-body-md w-full placeholder:text-on-surface-variant/50" placeholder="Email Address" type="email"/>
+<button class="material-symbols-outlined text-primary" data-icon="arrow_forward">arrow_forward</button>
+</div>
+</div>
+</footer>
+<script>
+        // Reveal Animations on Scroll
+        const reveals = document.querySelectorAll('.reveal');
+        
+        const revealOnScroll = () => {
+            const windowHeight = window.innerHeight;
+            reveals.forEach(reveal => {
+                const elementTop = reveal.getBoundingClientRect().top;
+                const elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveal.classList.add('active');
+                }
+            });
+        };
+
+        window.addEventListener('scroll', revealOnScroll);
+        window.addEventListener('load', revealOnScroll);
+
+        // Simple Smooth Navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body></html>

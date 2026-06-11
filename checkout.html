@@ -1,0 +1,580 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Secure Checkout | NIA</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              surface: "#fcf9f8",
+              outline: "#7f7663",
+              "inverse-on-surface": "#f3f0ef",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#fcf9f8",
+              "tertiary-fixed": "#e4e4cc",
+              "error-container": "#ffdad6",
+              "off-white": "#FFFFFF",
+              "primary-fixed-dim": "#e9c349",
+              "on-secondary-fixed-variant": "#554500",
+              "on-tertiary-fixed-variant": "#474836",
+              "on-background": "#1c1b1b",
+              "surface-variant": "#e5e2e1",
+              "primary-container": "#d4af37",
+              "on-error-container": "#93000a",
+              "on-primary-container": "#554300",
+              "surface-dim": "#dcd9d9",
+              "on-error": "#ffffff",
+              "on-tertiary-container": "#454634",
+              "surface-container-high": "#ebe7e7",
+              "on-tertiary-fixed": "#1b1d0e",
+              "warm-grey": "#E5E4E2",
+              "on-secondary-container": "#735f00",
+              "on-secondary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "secondary-fixed": "#ffe174",
+              "warm-ivory": "#FAF9F6",
+              secondary: "#705d00",
+              "outline-variant": "#d0c5af",
+              "surface-container-highest": "#e5e2e1",
+              "surface-tint": "#735c00",
+              "on-primary-fixed-variant": "#574500",
+              "on-primary": "#ffffff",
+              primary: "#735c00",
+              "on-primary-fixed": "#241a00",
+              "on-surface": "#1c1b1b",
+              "tertiary-container": "#b4b49d",
+              "primary-fixed": "#ffe088",
+              "inverse-primary": "#e9c349",
+              "secondary-fixed-dim": "#e7c433",
+              "tertiary-fixed-dim": "#c8c8b0",
+              tertiary: "#5e604d",
+              "surface-container-low": "#f6f3f2",
+              "on-surface-variant": "#4d4635",
+              "surface-container": "#f0edec",
+              background: "#fcf9f8",
+              "secondary-container": "#ffda49",
+              error: "#ba1a1a",
+              "inverse-surface": "#313030",
+              "on-secondary-fixed": "#221b00",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              "container-max": "1440px",
+              "section-gap": "120px",
+              "margin-mobile": "20px",
+              gutter: "24px",
+              "margin-desktop": "80px",
+              base: "8px",
+            },
+            fontFamily: {
+              "label-md": ["Montserrat"],
+              "display-lg": ["Playfair Display"],
+              "body-md": ["Montserrat"],
+              "headline-lg-mobile": ["Playfair Display"],
+              "headline-lg": ["Playfair Display"],
+              "label-lg": ["Montserrat"],
+              "body-lg": ["Montserrat"],
+              "headline-md": ["Playfair Display"],
+              "display-lg-mobile": ["Playfair Display"],
+            },
+            fontSize: {
+              "label-md": [
+                "12px",
+                {
+                  lineHeight: "1.2",
+                  letterSpacing: "0.05em",
+                  fontWeight: "500",
+                },
+              ],
+              "display-lg": [
+                "64px",
+                {
+                  lineHeight: "1.1",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+              "headline-lg-mobile": [
+                "32px",
+                { lineHeight: "1.2", fontWeight: "600" },
+              ],
+              "headline-lg": ["48px", { lineHeight: "1.2", fontWeight: "600" }],
+              "label-lg": [
+                "14px",
+                {
+                  lineHeight: "1.2",
+                  letterSpacing: "0.1em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+              "headline-md": ["32px", { lineHeight: "1.3", fontWeight: "500" }],
+              "display-lg-mobile": [
+                "40px",
+                { lineHeight: "1.2", fontWeight: "700" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        background-color: #faf9f6;
+      }
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 300,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .input-border-bottom {
+        border-bottom: 1px solid #e5e4e2;
+        border-top: 0;
+        border-left: 0;
+        border-right: 0;
+        background: transparent;
+      }
+      .input-border-bottom:focus {
+        border-bottom: 1px solid #1c1b1b;
+        outline: none;
+        ring: 0;
+      }
+      .sunlight-shadow {
+        box-shadow: 0 20px 40px -10px rgba(115, 92, 0, 0.05);
+      }
+    </style>
+  </head>
+  <body class="font-body-md text-on-surface">
+    <!-- Header Section -->
+    <header
+      class="fixed top-0 left-0 w-full z-50 bg-off-white/80 backdrop-blur-xl px-margin-mobile md:px-margin-desktop py-base flex items-center justify-between"
+    >
+      <div class="flex flex-col">
+        <h1
+          class="font-display-lg text-headline-md md:text-display-lg-mobile tracking-tighter text-on-background"
+        >
+          NIA
+        </h1>
+        <span class="font-label-md text-primary tracking-[0.2em] -mt-1"
+          >LISHE BORA</span
+        >
+      </div>
+      <a class="flex items-center gap-2 group" href="#">
+        <span
+          class="material-symbols-outlined text-on-surface transition-transform group-hover:-translate-x-1"
+          >arrow_back</span
+        >
+        <span class="font-label-lg text-label-lg uppercase">Back to Shop</span>
+      </a>
+    </header>
+    <main
+      class="pt-[140px] pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto"
+    >
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-section-gap">
+        <!-- Left Column: Checkout Details -->
+        <div class="lg:col-span-7 space-y-12">
+          <!-- Contact Information -->
+          <section>
+            <div class="flex items-center justify-between mb-8">
+              <h2 class="font-headline-md text-headline-md">
+                Contact Information
+              </h2>
+              <span class="font-label-md text-outline">Step 1 of 3</span>
+            </div>
+            <div class="space-y-6">
+              <div class="relative">
+                <input
+                  class="w-full input-border-bottom py-4 font-body-md"
+                  placeholder="Email Address"
+                  required=""
+                  type="email"
+                />
+              </div>
+              <div class="flex items-center gap-2">
+                <input
+                  class="rounded border-outline text-primary focus:ring-primary"
+                  id="newsletter"
+                  type="checkbox"
+                />
+                <label
+                  class="font-label-md text-on-surface-variant"
+                  for="newsletter"
+                  >Keep me updated on wellness tips and exclusive offers</label
+                >
+              </div>
+            </div>
+          </section>
+          <!-- Shipping Address -->
+          <section>
+            <div class="flex items-center justify-between mb-8">
+              <h2 class="font-headline-md text-headline-md">
+                Shipping Details
+              </h2>
+              <span class="font-label-md text-outline">Step 2 of 3</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+              <input
+                class="input-border-bottom py-4 font-body-md"
+                placeholder="First Name"
+                type="text"
+              />
+              <input
+                class="input-border-bottom py-4 font-body-md"
+                placeholder="Last Name"
+                type="text"
+              />
+              <div class="md:col-span-2 relative">
+                <select
+                  class="w-full input-border-bottom py-4 font-body-md appearance-none"
+                >
+                  <option>Tanzania (Local Delivery)</option>
+                  <option>Kenya</option>
+                  <option>Uganda</option>
+                  <option>Rwanda</option>
+                  <option>Rest of World (Worldwide Shipping)</option>
+                </select>
+                <span
+                  class="material-symbols-outlined absolute right-0 top-4 pointer-events-none"
+                  >expand_more</span
+                >
+              </div>
+              <input
+                class="md:col-span-2 input-border-bottom py-4 font-body-md"
+                placeholder="Address"
+                type="text"
+              />
+              <input
+                class="input-border-bottom py-4 font-body-md"
+                placeholder="City / District"
+                type="text"
+              />
+              <input
+                class="input-border-bottom py-4 font-body-md"
+                placeholder="Phone (For Mobile Money)"
+                type="text"
+              />
+            </div>
+          </section>
+          <!-- Payment Methods -->
+          <section>
+            <div class="flex items-center justify-between mb-8">
+              <h2 class="font-headline-md text-headline-md">Payment</h2>
+              <span class="font-label-md text-outline">Step 3 of 3</span>
+            </div>
+            <div class="space-y-4">
+              <!-- Mobile Money Cluster -->
+              <div
+                class="p-6 bg-white sunlight-shadow rounded-xl border border-warm-grey"
+              >
+                <p class="font-label-lg uppercase mb-4 text-primary">
+                  Mobile Money (TZ Only)
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  <label
+                    class="relative flex items-center justify-center p-4 border border-warm-grey rounded-lg cursor-pointer hover:border-primary transition-colors group"
+                  >
+                    <input
+                      class="absolute opacity-0"
+                      name="payment"
+                      type="radio"
+                    />
+                    <div class="text-center">
+                      <div
+                        class="w-12 h-12 bg-surface mx-auto rounded-full flex items-center justify-center mb-2 group-hover:bg-primary-container/20"
+                      >
+                        <span class="material-symbols-outlined text-primary"
+                          >smartphone</span
+                        >
+                      </div>
+                      <span class="font-label-md">M-Pesa</span>
+                    </div>
+                  </label>
+                  <label
+                    class="relative flex items-center justify-center p-4 border border-warm-grey rounded-lg cursor-pointer hover:border-primary transition-colors group"
+                  >
+                    <input
+                      class="absolute opacity-0"
+                      name="payment"
+                      type="radio"
+                    />
+                    <div class="text-center">
+                      <div
+                        class="w-12 h-12 bg-surface mx-auto rounded-full flex items-center justify-center mb-2 group-hover:bg-primary-container/20"
+                      >
+                        <span class="material-symbols-outlined text-primary"
+                          >payments</span
+                        >
+                      </div>
+                      <span class="font-label-md">Tigo Pesa</span>
+                    </div>
+                  </label>
+                  <label
+                    class="relative flex items-center justify-center p-4 border border-warm-grey rounded-lg cursor-pointer hover:border-primary transition-colors group"
+                  >
+                    <input
+                      class="absolute opacity-0"
+                      name="payment"
+                      type="radio"
+                    />
+                    <div class="text-center">
+                      <div
+                        class="w-12 h-12 bg-surface mx-auto rounded-full flex items-center justify-center mb-2 group-hover:bg-primary-container/20"
+                      >
+                        <span class="material-symbols-outlined text-primary"
+                          >send_to_mobile</span
+                        >
+                      </div>
+                      <span class="font-label-md">Airtel Money</span>
+                    </div>
+                  </label>
+                </div>
+              </div>
+              <!-- Card Option -->
+              <div
+                class="p-6 bg-white sunlight-shadow rounded-xl border border-warm-grey"
+              >
+                <label class="flex items-center justify-between cursor-pointer">
+                  <div class="flex items-center gap-4">
+                    <input
+                      checked=""
+                      class="text-on-background focus:ring-on-background"
+                      name="payment"
+                      type="radio"
+                    />
+                    <span class="font-label-lg uppercase"
+                      >Credit or Debit Card</span
+                    >
+                  </div>
+                  <div class="flex gap-2">
+                    <span class="material-symbols-outlined text-outline"
+                      >credit_card</span
+                    >
+                  </div>
+                </label>
+                <div class="mt-6 grid grid-cols-2 gap-4">
+                  <input
+                    class="col-span-2 input-border-bottom py-3 text-sm"
+                    placeholder="Card Number"
+                    type="text"
+                  />
+                  <input
+                    class="input-border-bottom py-3 text-sm"
+                    placeholder="MM / YY"
+                    type="text"
+                  />
+                  <input
+                    class="input-border-bottom py-3 text-sm"
+                    placeholder="CVC"
+                    type="text"
+                  />
+                </div>
+              </div>
+            </div>
+          </section>
+          <button
+            class="w-full bg-on-background text-off-white py-6 font-label-lg uppercase tracking-[0.2em] hover:bg-primary transition-all duration-300 scale-100 active:scale-[0.98] mt-8"
+          >
+            Complete Order
+          </button>
+          <p
+            class="text-center font-label-md text-outline flex items-center justify-center gap-2"
+          >
+            <span class="material-symbols-outlined text-sm">lock</span>
+            All transactions are secure and encrypted.
+          </p>
+        </div>
+        <!-- Right Column: Order Summary (Sticky) -->
+        <div class="lg:col-span-5">
+          <div
+            class="lg:sticky lg:top-[140px] bg-white sunlight-shadow p-8 rounded-xl border border-warm-grey space-y-8"
+          >
+            <h3
+              class="font-headline-md text-headline-sm border-b border-warm-grey pb-4"
+            >
+              Order Summary
+            </h3>
+            <!-- Item List -->
+            <div class="space-y-6">
+              <div class="flex gap-4">
+                <div
+                  class="relative w-24 h-24 bg-surface rounded-lg overflow-hidden flex-shrink-0"
+                >
+                  <img
+                    alt="Organic Baobab Powder"
+                    class="w-full h-full object-cover"
+                    data-alt="A premium close-up of a minimalist white glass container with a black label, filled with fine, pale organic powder. The background is a soft, warm ivory tone with artistic sunlight shadows playing across the surface. The overall mood is high-end, clean, and clinical yet luxurious, reflecting a boutique wellness aesthetic with muted natural tones and sharp contrasts."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdlEydYmVKfmNB6Z982lhTPtMnhahJdozRjkQnZSUd2qfdhksSvK7y5_z-HmlIbw1xHmfGTfqbZ96aWZuf4Jq9fn6jiLCbobf2zCcGQvDoEe-AyX9gq3EZdRsG16CjrPwzOw27XBP0K3D67JzfVj8mtXEsAzp91u2CeQ6mjWDI8iQAFBm05ID9VGZvptM0dFBCUU1yupzBzR65CS5FDG5zCEu0vJN611sP58Xd_Fy-CCCiHjhgR4oJr3M4aeOGI3_oEEkqalh8ETMA"
+                  />
+                  <span
+                    class="absolute -top-2 -right-2 w-6 h-6 bg-on-background text-off-white rounded-full flex items-center justify-center text-[10px] font-bold"
+                    >1</span
+                  >
+                </div>
+                <div class="flex-grow">
+                  <p class="font-label-lg uppercase">Organic Baobab Vitality</p>
+                  <p class="font-body-md text-outline text-sm">500g Jar</p>
+                </div>
+                <p class="font-label-lg">45,000 TZS</p>
+              </div>
+              <div class="flex gap-4">
+                <div
+                  class="relative w-24 h-24 bg-surface rounded-lg overflow-hidden flex-shrink-0"
+                >
+                  <img
+                    alt="Daily Multivitamin"
+                    class="w-full h-full object-cover"
+                    data-alt="A sleek black glass supplement bottle with an elegant, minimalist gold-foil label standing on a warm grey marble surface. High-contrast, sharp lighting from the side creates dramatic shadows, emphasizing the premium quality of the product. The color palette is restricted to deep blacks, warm whites, and gold accents, projecting a sense of authoritative luxury and scientific precision."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIavpjho7LqfzRcc2cgn1612bAW1BRiGdLwmpXoMr5n_diyXgS7NASytNMQr4Jn3dv1yD1gpvZYjQt-JQPQrhzdd_x9Lva9uekhikYtD4DMXooj53QEZdR1DjCSaGytQv2BF6O2DH6MdydlIMyqOlkWsVC0dSnbQHV35fT7sVbsNPebpmHBOSPR00seqNiiudLprCG-qFmbn4-ojvTAWxH7nZl0I8MXt5tO0k7N0LXcMPvFE4A3pH8SkCBAsZ6PfaUYpX6_c3hmfpZ"
+                  />
+                  <span
+                    class="absolute -top-2 -right-2 w-6 h-6 bg-on-background text-off-white rounded-full flex items-center justify-center text-[10px] font-bold"
+                    >2</span
+                  >
+                </div>
+                <div class="flex-grow">
+                  <p class="font-label-lg uppercase">Core Foundation Multi</p>
+                  <p class="font-body-md text-outline text-sm">60 Capsules</p>
+                </div>
+                <p class="font-label-lg">120,000 TZS</p>
+              </div>
+            </div>
+            <!-- Calculations -->
+            <div class="space-y-4 border-t border-warm-grey pt-6">
+              <div class="flex justify-between items-center">
+                <span class="font-body-md text-on-surface-variant"
+                  >Subtotal</span
+                >
+                <span class="font-label-lg">165,000 TZS</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="font-body-md text-on-surface-variant"
+                  >Shipping (Dar es Salaam)</span
+                >
+                <span class="font-label-lg">15,000 TZS</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="font-body-md text-on-surface-variant"
+                  >VAT (18%)</span
+                >
+                <span class="font-label-lg">32,400 TZS</span>
+              </div>
+              <!-- Promo Code -->
+              <div class="pt-4 flex gap-2">
+                <input
+                  class="flex-grow input-border-bottom py-2 text-sm"
+                  placeholder="Promo Code"
+                  type="text"
+                />
+                <button
+                  class="font-label-md uppercase text-primary border border-primary px-4 py-2 hover:bg-primary-fixed-dim transition-colors"
+                >
+                  Apply
+                </button>
+              </div>
+              <div
+                class="flex justify-between items-center pt-6 border-t border-on-background"
+              >
+                <span class="font-headline-md text-headline-sm">Total</span>
+                <div class="text-right">
+                  <span class="font-headline-md text-headline-sm"
+                    >212,400 TZS</span
+                  >
+                  <p class="text-[10px] text-outline uppercase tracking-wider">
+                    Including taxes
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- Trust Badges -->
+            <div class="grid grid-cols-2 gap-4 pt-4">
+              <div
+                class="flex items-center gap-2 text-[10px] font-label-md uppercase text-outline"
+              >
+                <span class="material-symbols-outlined text-sm">verified</span>
+                <span>Tanzania Bureau of Standards</span>
+              </div>
+              <div
+                class="flex items-center gap-2 text-[10px] font-label-md uppercase text-outline"
+              >
+                <span class="material-symbols-outlined text-sm">eco</span>
+                <span>Ethically Sourced</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- Simple Footer for Checkout -->
+    <footer
+      class="w-full px-margin-mobile md:px-margin-desktop py-base bg-surface-container-low border-t border-warm-grey"
+    >
+      <div
+        class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4"
+      >
+        <span class="font-label-md text-on-surface-variant"
+          >© 2024 NIA . CRAFTED IN TANZANIA.</span
+        >
+        <div class="flex gap-8">
+          <a
+            class="font-label-md text-on-surface-variant hover:text-primary transition-colors"
+            href="#"
+            >Privacy Policy</a
+          >
+          <a
+            class="font-label-md text-on-surface-variant hover:text-primary transition-colors"
+            href="#"
+            >Terms of Service</a
+          >
+          <a
+            class="font-label-md text-on-surface-variant hover:text-primary transition-colors"
+            href="#"
+            >Help Center</a
+          >
+        </div>
+      </div>
+    </footer>
+    <script>
+      // Simple interaction for payment selection
+      const paymentOptions = document.querySelectorAll('input[name="payment"]');
+      paymentOptions.forEach((option) => {
+        option.addEventListener("change", (e) => {
+          // Remove visual active states from all
+          document.querySelectorAll(".border-primary").forEach((el) => {
+            if (!el.closest("section")) el.classList.remove("border-primary");
+          });
+
+          // Add active state to selected
+          if (e.target.checked) {
+            e.target.closest("label").classList.add("border-primary");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
