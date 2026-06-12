@@ -24,56 +24,68 @@
         theme: {
           extend: {
             colors: {
-              surface: "#fcf9f8",
-              outline: "#7f7663",
-              "inverse-on-surface": "#f3f0ef",
-              "surface-container-lowest": "#ffffff",
-              "surface-bright": "#fcf9f8",
-              "tertiary-fixed": "#e4e4cc",
-              "error-container": "#ffdad6",
+              // --- Core Orange-Gold (Primary now tastes like gold) ---
+              primary: "#E07A10", // Orange-gold (warm, luminous, royal)
+              "on-primary": "#2E1A00",
+              "primary-container": "#FFD8A8", // Warm golden-orange glow
+              "on-primary-container": "#241400",
+              "primary-fixed": "#FFE8CC", // Pale gold-orange
+              "on-primary-fixed": "#241400",
+              "primary-fixed-dim": "#CC6A08", // Deeper orange-gold
+              "inverse-primary": "#F5A03A", // Luminous gold-orange
+              "surface-tint": "#E07A10",
+
+              // --- Secondary (Classic Gold - supports the primary) ---
+              secondary: "#D4AF37", // Pure royal gold
+              "on-secondary": "#241A00",
+              "secondary-container": "#FCE28A",
+              "on-secondary-container": "#241A00",
+              "secondary-fixed": "#FFF0B5",
+              "on-secondary-fixed": "#1F1500",
+              "secondary-fixed-dim": "#E0BA40",
+              "on-secondary-fixed-variant": "#4A3A00",
+
+              // --- Tertiary (Royal Plum - perfect with orange-gold) ---
+              tertiary: "#6B3A6B",
+              "on-tertiary": "#FFFFFF",
+              "tertiary-container": "#F0D0F0",
+              "on-tertiary-container": "#2A1A2A",
+              "tertiary-fixed": "#FFD8A8",
+              "on-tertiary-fixed": "#1C0E1C",
+              "tertiary-fixed-dim": "#D0B0D0",
+              "on-tertiary-fixed-variant": "#4A284A",
+
+              // --- Surfaces (Warm golden ivory) ---
+              surface: "#FFFCF5",
+              "surface-bright": "#FFFCF5",
+              "surface-dim": "#E8DEC8",
+              "surface-container-lowest": "#FFFFFF",
+              "surface-container-low": "#FEF8EC",
+              "surface-container": "#F8F0E0",
+              "surface-container-high": "#F0E8D4",
+              "surface-container-highest": "#E8DEC8",
+              "surface-variant": "#F2ECE0",
+              background: "#FFFCF5",
+              "on-background": "#1E1A10",
+              "on-surface": "#1E1A10",
+              "on-surface-variant": "#4D4534",
+              "inverse-surface": "#2E2A1E",
+              "inverse-on-surface": "#F5EFE2",
+
+              // --- Outline (Warm gold-undertone) ---
+              outline: "#B89840",
+              "outline-variant": "#D8C88A",
+
+              // --- Error (unchanged) ---
+              error: "#BA1A1A",
+              "on-error": "#FFFFFF",
+              "error-container": "#FFDAD6",
+              "on-error-container": "#93000A",
+
+              // --- Custom Royal Neutrals ---
               "off-white": "#FFFFFF",
-              "primary-fixed-dim": "#e9c349",
-              "on-secondary-fixed-variant": "#554500",
-              "on-tertiary-fixed-variant": "#474836",
-              "on-background": "#1c1b1b",
-              "surface-variant": "#e5e2e1",
-              "primary-container": "#d4af37",
-              "on-error-container": "#93000a",
-              "on-primary-container": "#554300",
-              "surface-dim": "#dcd9d9",
-              "on-error": "#ffffff",
-              "on-tertiary-container": "#454634",
-              "surface-container-high": "#ebe7e7",
-              "on-tertiary-fixed": "#1b1d0e",
-              "warm-grey": "#E5E4E2",
-              "on-secondary-container": "#735f00",
-              "on-secondary": "#ffffff",
-              "on-tertiary": "#ffffff",
-              "secondary-fixed": "#ffe174",
-              "warm-ivory": "#FAF9F6",
-              secondary: "#705d00",
-              "outline-variant": "#d0c5af",
-              "surface-container-highest": "#e5e2e1",
-              "surface-tint": "#735c00",
-              "on-primary-fixed-variant": "#574500",
-              "on-primary": "#ffffff",
-              primary: "#735c00",
-              "on-primary-fixed": "#241a00",
-              "on-surface": "#1c1b1b",
-              "tertiary-container": "#b4b49d",
-              "primary-fixed": "#ffe088",
-              "inverse-primary": "#e9c349",
-              "secondary-fixed-dim": "#e7c433",
-              "tertiary-fixed-dim": "#c8c8b0",
-              tertiary: "#5e604d",
-              "surface-container-low": "#f6f3f2",
-              "on-surface-variant": "#4d4635",
-              "surface-container": "#f0edec",
-              background: "#fcf9f8",
-              "secondary-container": "#ffda49",
-              error: "#ba1a1a",
-              "inverse-surface": "#313030",
-              "on-secondary-fixed": "#221b00",
+              "warm-grey": "#EAE0CC",
+              "warm-ivory": "#FDF8EC",
             },
             borderRadius: {
               DEFAULT: "0.25rem",
@@ -196,7 +208,7 @@
           >
           <a
             class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all duration-300"
-            href="/ritual.html"
+            href="/journal.html"
             >Wellness</a
           >
         </div>
